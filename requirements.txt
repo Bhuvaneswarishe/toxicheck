@@ -1,0 +1,11 @@
+flask
+flask-cors
+python-dotenv
+requests
+qdrant-client
+sentence-transformers
+tqdm
+pillow
+opencv-python
+google-generativeai
+twilio
