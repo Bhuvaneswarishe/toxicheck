@@ -38,20 +38,20 @@ toxicheck/
 
 ---
 
-## ⚙️ Prerequisites
+##  Prerequisites
 
 -Python - 3.12 
 
-## 🛠️ Installation & Setup
+##  Installation & Setup
 
-### 1️⃣ Clone the Repository
+### Clone the Repository
 
 ```bash
 git clone https://github.com/Bhuvaneswarishe/toxicheck.git
 cd toxicheck
 ```
 
-### 2️⃣ Create & Activate Virtual Environment
+###  Create & Activate Virtual Environment
 
 ```bash
 python3 -m venv venv
@@ -59,7 +59,7 @@ source venv/bin/activate     # Linux / macOS
 venv\\Scripts\\activate        # Windows
 ```
 
-### 3️⃣ Install Backend Dependencies
+###  Install Backend Dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -67,7 +67,7 @@ pip install -r requirements.txt
 
 ---
 
-## 🚀 Running the Backend Server
+##  Running the Backend Server
 
 Ensure your virtual environment is activated, then:
 
@@ -82,11 +82,11 @@ You should see:
  * Running on http://127.0.0.1:5000
 ```
 
-⚠️ **Keep this server running** — it powers the frontend API requests.
+ **Keep this server running** — it powers the frontend API requests.
 
 ---
 
-## 🌐 Running the Frontend
+##  Running the Frontend
 
 1. Navigate to the `frontend/` folder
 2. Open `index.html` in any modern browser (Chrome / Edge / Firefox)
@@ -99,7 +99,7 @@ The frontend will:
 
 ---
 
-## 📸 Example Usage
+##  Example Usage
 
 1. Upload an image containing food ingredient labels
 2. Backend performs OCR on the image
@@ -108,7 +108,7 @@ The frontend will:
 
 ---
 
-## 🧠 How It Works (Overview)
+##  How It Works (Overview)
 
 1. User uploads an image through the HTML interface
 2. JavaScript sends the image to the Flask API
@@ -119,7 +119,7 @@ The frontend will:
 
 ---
 
-## 🧪 Test Samples
+##  Test Samples
 
 You can try the application using example images from:
 
