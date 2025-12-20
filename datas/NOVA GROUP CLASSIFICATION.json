@@ -1,0 +1,2502 @@
+[
+  {
+    "product_name": "Eau minérale naturelle",
+    "ingredients": "100% mineral water",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Eau De Source",
+    "ingredients": "Eau de source Noemie\r\n\r\nCalcium Ca2+ 113 mg/l\r\nMagnesium Mg2+ 228 mg/l\r\nSodium Na 7 mg/l\r\nPotassium K 2 mg/l\r\nSilice SiOz 15 mg/l\r\nBicarbonates HCO3 - 447 mg/l\r\nSulfates SO42 - 53 mg/l\r\nChlorure Cl - 8 mg/l\r\nNitrates NO3 - &lt;2 mg/l\r\nFluor F - &lt;1 mg/l\r\npH 7.3",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Marmite Yeast Extract",
+    "ingredients": "yeast extract, barley, wheat, oats, rye, salt, vegetable juice concentrate, thiamin, riboflavin, niacin, vitamin B12, folic acid, natural flavouring, celery",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Original Taste",
+    "ingredients": "Water, fructose - glucose syrup, carbon dioxide, colorant: e150d, acid: phosphoric acid, natural flavorings (including caffeine).",
+    "nova_group": 4
+  },
+  {
+    "product_name": "اكوافينا",
+    "ingredients": "Aqua",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Prince Goût Chocolat",
+    "ingredients": "WHEAT flour 35%, whole WHEAT flour 15.7%, sugar, vegetable oils (palm, rapeseed), low-fat cocoa powder 4.5%, glucose syrup, WHEAT starch, raising agents (ammonium bicarbonate, sodium bicarbonate, disodium diphosphate), emulsifiers (SOY lecithin, sunflower lecithin), salt, skimmed MILK powder, lactose and MILK proteins, flavors, MAY CONTAIN EGG.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Lindt Excellence 90%",
+    "ingredients": "cocoa mass, cocoa butter, fat reduced cocoa, sugar, vanilla",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Excellence 70% Cocoa Intense Dark",
+    "ingredients": "Cocoa mass, sugar, cocoa butter, vanilla.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Orange juice",
+    "ingredients": "Water, Orange juice and pulp, Sugar, Acids: E300, E440, Emulsifiers: E445, E414, Natural flavors, Sweeteners: E950, E954, Color: E160a",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Sésame",
+    "ingredients": "Wheat flour, brown cane sugar, rapeseed oil, toasted sesame 10.6%, wheat germ 5.4%, whole wheat flour 5.4%, natural flavor, magnesium, emulsifier: lecithins, raising agents (potassium tartrates, sodium carbonates, ammonium carbonates), sea salt, wheat starch, vitamins (E, PP, B6, B1, B9).",
+    "nova_group": 4
+  },
+  {
+    "product_name": "zero sin azúcares Fibra",
+    "ingredients": "Whole _wheat_ flour 57,5 %, sweetener (maltitol), vegetable oil 16,5 % (sunflower high oleic), vegetable fibre 3,5 %, pea fiber 3,5 %, raising agents (sodium hydrogen carbonate and ammonium hydrogen carbonate), emulsifier (_soya_ lecithin), salt, flavours.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Excellence 85% Cacao Rich Dark",
+    "ingredients": "Cocoa mass, low fat cocoa powder, cocoa butter, demerara sugar, vanilla.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Sourdough White Ciabattin Bread",
+    "ingredients": "Wheat Flour (Fortified with Calcium Carbonate, Iron, Niacin, Thiamin), Water, Salt, Fermented Wheat Flour.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Geröstete Mandel Ohne Zucker",
+    "ingredients": "Water, Almond (2.3%), Sugar, Calcium (Tri - calcium phosphate), Sea salt, Stabilisers (Locust bean gum, Gellan gum), Emulsifier (Lecithins), Natural flavouring, Vitamins (B2, B12, E, D2).",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Chocolat noir - 85% cacao",
+    "ingredients": "Cocoa mass, fat reduced cocoa powder, cocoa butter, sugar, emulsifier: soya lecithins, vanilla extract.\r\nDark chocolate containts: Cocoa solids 85% minimum.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "The Great White Sourdough",
+    "ingredients": "Wheat Flour (Wheat Flour, Calcium Carbonate, Iron, Niacin, Thiamin), Water, Rye Flour, Salt, Fermented Wheat",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Sourdough Grains & Seeds",
+    "ingredients": "Wheat Flour (Wheat Flour, Calcium Carbonate, Iron, Niacin, Thiamin), Water, Mixed Seeds (Golden Linseeds, Sunflower Seeds (6%), Sprouted Spelt (Wheat) Grains (1.5%), Salt, Fermented Wheat Flour.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Mandeln",
+    "ingredients": "shelled almonds",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Salim",
+    "ingredients": "gluten free",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Coca-Cola",
+    "ingredients": "carbonated water, sugar, coloring, e150d, acidifier, phosphoric acid, natural flavors (plant extracts, caffeine),",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Spreadable Slightly Salted",
+    "ingredients": "butter (64%) (milk), rapeseed oil, water, lactic culture (milk), salt",
+    "nova_group": 2
+  },
+  {
+    "product_name": "Organic 70% Dark Chocolate Bar",
+    "ingredients": "cocoa mass #, cane sugar #, cocoa butter #, vanilla extract #, may contain nuts, milk,",
+    "nova_group": 3
+  },
+  {
+    "product_name": "jibal jben",
+    "ingredients": "تخصص جبن بالقشدة المكونات : حليب كامل الدسم، قشدة (40%)، نشا، مثبتات (E1442 و E1450)، ملح، خمائر حليبية، مادة حافظة : سوريات البوتاسيوم يحفظ على الأكثر في 6 درجات تاريخ الإنتاج - تاريخ انتهاء الصلاحية - 30 يوما يستهلك إلى غاية : انظر جانب العلبة",
+    "nova_group": 4
+  },
+  {
+    "product_name": "sauce tomate cuisinée",
+    "ingredients": "Tomato, tomato concentrate, water, non-hydrogenated sunflower oil, sugar, modified corn starch, salt, natural onion flavor, onion, garlic, white pepper",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Coke Zero",
+    "ingredients": "carbonated water, colouring (e150d), acidifier (phosphoric acid), sweeteners (aspartame, acesulfame-k), natural flavors, caffeine aroma, acidity regulator (sodium citrates)",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Fasole albă în sos de roșii",
+    "ingredients": "Beans (50%), Tomatoes (36%), Water, Sugar, Modified Cornflour, Salt, Spice Extracts , Herb Extract",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Hafer Milch",
+    "ingredients": "Water, _Oat_ (9.9%), Sunflower oil, Soluble corn fibre, Calcium (Calcium carbonate), Sea salt, Stabiliser (Gellan gum), Potassium iodide, Vitamins B2, D2.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Oat Drink Barista Edition",
+    "ingredients": "water,  oats  10%, rapeseed oil, acidity regulator (dipotassium phosphate), minerals (calcium carbonate, potassium iodide), salt, vitamins (d2, riboflavin and b12),",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Tartine croustillante Authentique",
+    "ingredients": "wholemeal rye flour (77 g*), rye flour (28 g*), yeast, salt, may contain traces of milk and sesame seeds, *in g per 100 g of product,",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Excellence Noir Intense 70% Cacao",
+    "ingredients": "cocoa paste, sugar, cocoa butter, vanilla,",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Nocciolata",
+    "ingredients": "raw sugar, hazelnut paste 18,5%, sunflower oil, skimmed milk powder, low-fat cocoa powder 6,5%, cocoa butter, emulsifier: soy lecithin, vanilla extract",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Pâte à tartiner noisettes et cacao",
+    "ingredients": "sugar, hazelnuts 20%, vegetable oils (sunflower, rapeseed), skimmed milk powder, low-fat cocoa powder 5.5%, cocoa butter, emulsifier: sunflower lecithin, vanilla extract, may contain other nuts,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Lightly sea salted crisps",
+    "ingredients": "Potatoes, sunflower oil, sea salt. May contain Milk.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Weetabix",
+    "ingredients": "Wholegrain Wheat (95%), Malted Barley Extract, Sugar, Salt, Niacin, Iron, Riboflavin (B2), Thiamin (B1), Folic Acid.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Dark chocolate",
+    "ingredients": "cocoa mass, cocoa butter, fat-reduced cocoa powder, cane sugar, vanilla extract",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Eau Minérale Naturelle",
+    "ingredients": "EAU MINÉRALE NATURELLE",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Excellence Noir Puissant 85% Cacao",
+    "ingredients": "Pâte de cacao, cacao maigre, beurre de cacao, cassonade, vanille bourbon naturelle en gousse.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Tartine Doux",
+    "ingredients": "non-hydrogenated vegetable oils 54% (rapeseed from france, coconut, palm, palm kernel, flax), water, emulsifiers (mono and diglycerides of fatty acids, sunflower lecithin), salt, natural flavours, antioxidant (rosemary extract), concentrated lemon juice, colour (beta-carotene), vitamin b1,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Fourrés Chocolat Noir",
+    "ingredients": "_Wheat_ flour 39%, dark chocolate 25% (cocoa mass, cane sugar, cocoa butter), unrefined brown cane sugar, wholemeal _wheat_ flour 15%, oleic sunflower oil, natural vanilla flavouring, skimmed _milk_ powder, sea salt, raising agents: ammonium carbonates, sodium carbonates, thickener: acacia gum, antioxidant: rosemary extract.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "NOIR INTENSE 74% CACAO",
+    "ingredients": "cocoa mass, sugar, cocoa butter, fat reduced cocoa powder, emulsifier: lecithins (soya), natural vanilla flavouring, dark chocolate contains: cocoa solids 74% minimum,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Pur beurre de cacahuète",
+    "ingredients": "peanut puree",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Sojasauce",
+    "ingredients": "Water, _Soybeans_, _Wheat_, Salt.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Skyr nature 0%",
+    "ingredients": "Fat free yogurt (_Milk_).",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Organic Lightly Salted Wholegrain Low Fat Rice Cakes",
+    "ingredients": "Organic wholegrain rice 99.8%, Sea Salt",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Pain de mie grandes tranches Seigle & Graines 500g",
+    "ingredients": "wheat flour* 41%, water, brown flax seeds 6,1%, yellow flax seeds 6,1%, hulled sunflower seeds 6%, rye flour 5,1%, wheat gluten, roasted malted barley flour, yeast, barley malt extract, salt, vinegar, natural flavouring (contains alcohol), preservative: calcium propionate, antioxidant: acerola extract, possible traces of eggs, milk, sesame seeds, soya and mustard, * ingredient from french fair trade,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "JASON'S SOURDOUGH 07 SUPERB SPROUTED GRAINS",
+    "ingredients": "Wheat Flour (Wheat Flour, Calcium Carbonate, Iron, Niacin, Thiamin), Water, Wholemeal Spelt (Wheat) Flour, Sprouted Spelt (Wheat) Grains (5%), Rye Flour, Salt, Fermented Wheat Flour.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "FIBRES",
+    "ingredients": "whole rye flour (57 g), wheat bran (27 g), oatmeal (13 g), sesame seeds (7.9 g), wheat germ, salt.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Krisprolls complets sans sucres ajoutés",
+    "ingredients": "Whole wheat flour (62%), wheat flour, vegetable oils (fully hydrogenated rapeseed oil), barley malt, yeast, salt.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "14 Maxi Tranches complet sans sucres ajoutés",
+    "ingredients": "Ingrédients: Farine complète de blé (63%), eau, farine de blé (2,2%), huile de colza, levure, arôme naturel (contient alcool), sel, farine de maïs fermentée, gluten de blé, jus d'acérola en poudre. Présence possible de: Lait, œufs, graines de sésame.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "PESTO alla GENOVESE",
+    "ingredients": "sunflower oil, fresh basil 30%, cashew nuts, parmigiano reggiano pdo cheese 5%, (milk), maize fibre, whey powder (milk), salt, milk protein, extra virgin olive oil, sugar, basil extract, natural flavourings (milk), acidity regulator: lactic acid, garlic",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Mandelmilch mit Zucker",
+    "ingredients": "Water, almond (2,3%), sugar, tri-calcium phosphate, sea salt, stabilisers (locust bean gum, gellan gum), emulsifier (lecithins (sunflower)], natural flavouring, vitamins (B2, B12, E, D2]. May contain traces of nuts (no peanuts).",
+    "nova_group": 4
+  },
+  {
+    "product_name": "cruesly mélange de noix",
+    "ingredients": "whole oats 32%, whole wheat 18%, glucose syrup, sunflower oil, sugar, toasted almonds 4, 2%, hazelnuts 4%, oligofructose, pecans 1, 5%, wheat flour, rice flour, brazil nuts 1%, honey, natural flavours, antioxidant tocopherol, may contain traces of milk, soy and sesame.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Tomato Ketchup",
+    "ingredients": "tomatoes, spirit vinegar, sugar, salt, spice and herb extracts (contain _celery_), spice",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Original",
+    "ingredients": "_WHEAT_ flour, palm oil, glucose syrup, _BARLEY_ malt extract, raising agents (ammonium carbonates, sodium carbonates), salt, _EGGS_, flavouring, flour treatment agent (sodium _METABISULFITE_).",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Nutella",
+    "ingredients": "Sucre, huile de palme, NOISETTES 13%, LAIT écrémé en poudre 8,7%, cacao maigre 7,4%, émulsifiants : lécithines [ SOJA ] vanilline",
+    "nova_group": 4
+  },
+  {
+    "product_name": "S. Pellegrino Water",
+    "ingredients": "carbonated water 100%",
+    "nova_group": 1
+  },
+  {
+    "product_name": "nutella",
+    "ingredients": "sugar, palm oil, hazelnuts 13%, skimmed milk powder 8.7%, low-fat cocoa 7.4%, emulsifiers: lecithins soya , vanillin,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Primevère bio doux tartine & cuisson",
+    "ingredients": "organic non-hydrogenated vegetable oils 54,5% (colza, palm)', water, emulsifier: organic sunflower lecithin, salt, natural aromas, organic concentrated lemon juice,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Vegan Bouillon powder reduced salt",
+    "ingredients": "Sea salt, Potato starch, Hydrolysed vegetable protein, Vegetable oil (sunflower, rapeseed), (onion, parsnip, carrot, leek), Celery seed, Parsley, Turmeric, White pepper, Garlic, Mace, Lovage, Nutmeg.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "La salvetat",
+    "ingredients": "spring water",
+    "nova_group": 4
+  },
+  {
+    "product_name": "NATURAL YOGURT",
+    "ingredients": "Milk",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Tartines craquantes au sarrasin imp",
+    "ingredients": "Farine de maïs* (70%), farine de riz*, sel marin. * K issus de l'agriculture biologique. • sans sucres ajoutés(¹) (contient des sucres naturellement présents.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Dark Rye Crispbread",
+    "ingredients": "wholegrain rye flour, salt",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Coca-Cola Zero",
+    "ingredients": "carbonated water, colour (caramel e150d), acid (phosphoric acid), sweeteners (aspartame, acesulfame k), natural flavourings (including caffeine), acidity regulator (sodium citrates) contains a source of phenylalanine,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Pipas",
+    "ingredients": "Sunflower seeds, wheat flour, salt",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Pomme 🍏 🍎 Noisette🥜",
+    "ingredients": "wheat flour 68,5 %, rapeseed oil, fruit sugar syrup, concentrated apple juice 5,3 %, roasted hazelnuts 5,3 %, wheat germ 5,2 %, chicory fibre: fructooligosaccharides, barley malt extract, natural apple flavour, emulsifier: rapeseed lecithins, wheat starch , baking powders (potassium tartrates, potassium carbonates), vitamins b1, b2,  b6, b9, pp and e, made in a workshop that uses other nuts, lupine, milk, sesame and soy,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "coca cola 0,5",
+    "ingredients": "water, fructose-glucose syrup, carbon dioxide, colorant: e150d, acid: phosphoric acid, natural flavors, caffeine flavoring,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Le Beurre Tendre Doux",
+    "ingredients": "cream (origin france), milk fat , lactic ferments,",
+    "nova_group": 2
+  },
+  {
+    "product_name": "Family Pack",
+    "ingredients": "Wholegrain _Wheat_ (95%), Malted _Barley_ Extract, Sugar, Salt, Niacin, Iron, Riboflavin (B2), Thiamin (B1), Folic Acid.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Aveia em flocos finos Lidl",
+    "ingredients": "100 % wholemeal oat flakes",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Organic Vegetable Stock Cubes",
+    "ingredients": "Sea salt, potato starch, sustainable palm oil, sugar, vegetables 6.8% (_celery_, onion, parsnip, tomato), sunflower oil, yeast extract, caramelised sugar, herbs and spices (lovage, turmeric, parsely, black pepper).",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Oat",
+    "ingredients": "oat  base (96,6%) (water,  oat  (9,8%)), soluble corn fibre, sunflower oil, calcium (tri-calcium phosphate), sea salt, stabiliser (gellan gum), vitamins b2, b12, d2,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Dark Chocolate 70%",
+    "ingredients": "Cocoa Mass, Sugar, Cocoa Butter, Emulsifier: Soya Lecithins, Vanilla Extract.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Tofoo Naked",
+    "ingredients": "Organic Tofu (Water, Organic _Soya_ Beans 36%, Nigari).",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Carré Frais",
+    "ingredients": "skimmed milk (origin: france), salt, lactic ferments.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Crunchy oats & honey",
+    "ingredients": "whole grain oat flakes (60%),sugar, refined sunflower oil, honey (3%), salt, cane molasses, emulsifier (sunflower lecithin), gasifier (sodium acid carbonate),",
+    "nova_group": 4
+  },
+  {
+    "product_name": "nutella",
+    "ingredients": "sugar, palm oil, hazelnuts (13%), skimmed milk powder (8,7%), fat-reduced cocoa (7,4%), emulsifier: lecithins (soya), vanillin",
+    "nova_group": 4
+  },
+  {
+    "product_name": "2 Bars Milk and Hazelnuts",
+    "ingredients": "_MILK_ chocolate 31.5% (sugar, cocoa butter, cocoa mass, skimmed _MILK_ powder, concentrated _BUTTER_, emulsifier: lecithins (_SOYA_), vanillin), sugar, palm oil, _WHEAT_ flour, _HAZELNUTS_ (10.5%), skimmed _MILK_ powder, whole _MILK_ powder, chocolate (sugar, cocoa mass, cocoa butter, emulsifier: lecithins (_SOYA_), vanillin), fat-reduced cocoa, emulsifier: lecithins (_SOYA_), raising agents (sodium bicarbonate, ammonium bicarbonate), salt, vanillin.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Figue & son",
+    "ingredients": "wholemeal wheat flour 26.5%, wheat flour 26.1%, wheat bran 19.9%, rapeseed oil, brown cane sugar, fig paste 5.1%, natural fig flavour, natural flavour, emulsifier: rapeseed lecithins, baking powders (citric acid, potassium carbonates, sodium carbonates), made in a workshop that uses nuts, lupine,  eggs, sesame and soy,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Levure de bière",
+    "ingredients": "brewer's yeast flakes 93%, barley malt extract7%",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Croustillant Chocolat",
+    "ingredients": "whole oatmeal 34% - whole wheat flake 17% - unrefined cane sugar 12% - dark chocolate 10% (cocoa paste, cane sugar, cocoa butter) - extruded cereals 9% (rice flour, barley malt flour, sea salt) - wheat flour 7% - oleic sunflower oil - flaxseed 3,5% - raped coconut,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Zero Sugar",
+    "ingredients": "water, carbonic acid, colouring, e 150 sweeteners: cyclamate, acesulfame k and aspartame, acidifiers: e 338, acidity regulator: sodium citrates, natural flavourings, flavouring caffeine",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Pain De Mie Bio",
+    "ingredients": "wheat flour*, water, whole wheat flour* 13%, brown cane sugar*, yeast, rapeseed oil*, apple cider vinegar*, wheat bran*, salt, wheat gluten*, ascorbic acid, possible traces of soy",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Wholegrain Rye Bread",
+    "ingredients": "Wholemeal Rye, Water, Sourdough (Water, Wholemeal Rye, Rye Flour, Wheat Flour), Wholegrain Rye Flour, Invert Sugar Syrup, Salt, Rye Flakes, Yeast.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Bitter Extra Kraftig",
+    "ingredients": "cocoa solids 99%, cocoa paste, fat-reduced cocoa, cocoa butter, demerara sugar, may contain nuts, milk and soya,",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Seed Sensations",
+    "ingredients": "Wheat Flour (Calcium, Iron, Niacin, Thiamin), Water, Seed Mix 13% (Toasted Brown Linseed, Toasted Sunflower Seeds, Pumpkin Seeds, Sunflower Seeds, Millet Seeds, Golden Linseed, Poppy Seeds), Yeast, Wheat  Protein, Salt, Soya Flour, Malted Barley Flour, Granulated Sugar, Barley Flour, Preservative (E282), Caramelised Sugar, Barley Fibre, Emulsifier (E472e), Flour Treatment Agent (Ascorbic Acid).",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Sardines Huile d'Olive Vierge Extra",
+    "ingredients": "sardines , extra virgin olive oil, salt,",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Coca-Cola",
+    "ingredients": "carbonated water, sugar, colour (caramel e150), acid (phosphoric acid), natural flavourings (including caffeine)",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Pains au lait x10",
+    "ingredients": "wheat flour 43%, sourdough 21%, wheat flour 11%, water, salt, fresh eggs 11%, sugar, pastry butter, rapeseed oil, yeast, skimmed milk powder equivalent to 10% reconstituted skimmed milk, emulsifier: mono and diglycerides of fatty acids, salt, wheat protein, wheat gluten, carrot extract, flavourings, antioxidant: ascorbic acid, milk protein",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Chocolat au lait",
+    "ingredients": "Sugar, Cocoa butter, Cocoa mass, Skimmed milk powder, Sweet whey powder (from milk), Concentrated butter, Emulsifier (Soya lecithine), Hazelnut Paste, Flavouring",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Tomato Ketchup",
+    "ingredients": "Tomatoes, Spirit Vinegar, Sugar, Salt, Spice and Herb Extracts (Celery), Spice",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Bakery Co. 5 The Original Bagels",
+    "ingredients": "WHEAT Flour (with added Calcium Carbonate, Iron, Niacin, Thiamin), Water, Sugar, Yeast, Vinegar, Salt, Rapeseed Oil, Preservative (Calcium Propionate), Maize, Sweet potato puree, Malted BARLEY Flour, Flour Treatment Agent (Ascorbic Acid)",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Coca Cola",
+    "ingredients": "water, sugar, carbonic acid, e150d, e338, natural flavors including caffeine",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Yeo Valley Organic kefir natural fermented yogurt",
+    "ingredients": "Organic MILK, fermented with live kefir cultures",
+    "nova_group": 1
+  },
+  {
+    "product_name": "RICORE Original",
+    "ingredients": "soluble coffee 33.2%, chicory fiber (oligofructose) 33%, soluble chicory 30%, magnesium sulfate,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Brioche Tranchée Bio 400g",
+    "ingredients": "WHEAT flour*/** 54%, whole EGGS*/** 14%, brown cane sugar*, sunflower oil*, sourdough* (water, WHEAT*/** 2% and RYE* flours, yeasts), WHEAT GLUTEN*, natural vanilla flavouring* (contains alcohol*), salt, yeast, vanilla extract*, deactivated yeast. Possible traces of milk, mustard and soya. *Ingredients from Organic Farming. **Ingredients from French fair trade.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Philadelphia",
+    "ingredients": "Full fat soft CHEESE, salt, stabiliser (guar gum), acid (citric acid). Made with pasteurised milk.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Pulco Citron",
+    "ingredients": "water, concentrated juice: lemon 35.5% and orange 4.5% (equivalent to 40% reconstituted juice), lemon pulp 5%, acidifier: citric acid, natural lemon extract.",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Tomato Ketchup",
+    "ingredients": "tomatoes, vinegar, sugar, salt, extracts of herbs (celery), extracts of spices, spice",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Tomato Ketchup",
+    "ingredients": "Tomatoes, Spirit Vinegar, Sugar, Salt, Spice and Herb Extracts (contain Celery), Spice.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Real Mayonnaise",
+    "ingredients": "rapeseed oil (78%), _egg_ , _egg_ yolk (7,9%), water, spirit vinegar, sugar, salt, lemon juice concentrate, flavourings, antioxidant (calcium disodium EDTA), paprika extract, sunflower oil",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Vegetable Fat Spread with 10% Olive Oil",
+    "ingredients": "Vegetable oils (rapeseed, palm, olive (10%)), water, salt (1.1%), buttermilk (_milk_), emulsifiers (mono - & diglycerides of fatty acids, lecithin), natural flavourings, vitamins A & D.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Pesto Rosso",
+    "ingredients": "Tomato pulp 37%, sunflower oil, tomato concentrate 15%, Grana Padano PDO cheese (milk, lysozyme from egg), cashews, sugar, salt, basil, Balsamic Vinegar of Modena (wine vinegar, cooked grape must) 2%, whey powder (milk), Pecorino Romano PDO cheese (sheep's milk), rice starch, garlic, acidity regulator: lactic acid, natural flavouring (milk).",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Sirop d'Agave",
+    "ingredients": "agave syrup 100%",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Carré Frais - Nature",
+    "ingredients": "Skimmed milk and cream (origin: France), salt, lactic ferments.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Mayonnaise",
+    "ingredients": "rapeseed oil (78%), egg , egg yolk (7,9%), water, spirit vinegar, sugar, salt, lemon juice concentrate, flavourings, antioxidant (calcium disodium edta), paprika extract, sunflower oil,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Vanille au soja",
+    "ingredients": "water, hulled soybeans (7.3%), sugar, glucose-fructose syrup, stabiliser (pectin), acidity regulators (citric acid, sodium citrate), tricalcium phosphate, carrot extract, sea salt, vitamins (riboflavin (b2), b12, d2), flavouring, natural flavouring, vanilla powder (0.03%), antioxidants (tocopherol extract, ascorbyl palminate), yoghurt cultures (s, thermophilus, l, bulgaricus)",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Weetabix produit à base de blé complet 100%",
+    "ingredients": "Whole wheat (95%), malted barley extract, sugar, salt, niacin, iron, riboflavin (b2), thiamin (b1), folic acid.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Bio lait d'amande",
+    "ingredients": "water, 2,3% almonds', maltodextrins', sea salt, stabilizers: carob seed flour, gellanic gum, emulsifier: sunflower lecithin', natural aroma, 'from organic farming",
+    "nova_group": 4
+  },
+  {
+    "product_name": "5% Greek Yogurt",
+    "ingredients": "Pasteurised skimmed milk, cream (milk), live active yoghurt cultures (L. Bulgaricus, S. Thermophilus, L. Acidophilus, Bifidus, L. Casei).\n\nno palm oil",
+    "nova_group": 1
+  },
+  {
+    "product_name": "36 Wheat Bisks",
+    "ingredients": "whole wheat (95%), barley malt extract, sugar, salt, niacin, iron, riboflavin, thiamin, folic acid,",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Rye & Mixed Seed Sourdough Bread",
+    "ingredients": "Wheat Flour [Wheat Flour, Calcium Carbonate, Iron, Niacin, Thiamin], Water, Wholemeal Wheat Flour, Malted Wheat Flakes, Rye Flour, Millet Seed (2%), Golden Linseed (2%), Sunflower Seed (2%), Rapeseed Oil, Fermented Wheat Flour, Salt, Poppy Seeds (0.6%), Molasses, Malted Wheat Flour, Flour Treatment Agent (Ascorbic Acid), Rice Flour.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Excellence Noir Subtil Doux 70% Cacao",
+    "ingredients": "cocoa mass, sugar, cocoa butter, emulsifier (soya lecithin), vanilla, may contain hazelnuts, almonds, milk,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "st hubert bio & végétal",
+    "ingredients": "organic vegetable oils 52% (oleic sunflower, rapeseed, coconut, shea, hazelnut), water, salt, emulsifier (organic soy lecithin), stabilizing (pectin),",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Sour Cream & Onion",
+    "ingredients": "Dehydrated potatoes, vegetable oils (Conflower, corn), rice flour, wheat starch, corn flour, sour cream & onion flavour, wheat starch, flavour enhancers (monosodium glutamate, disodium guanylate, disodium inosinate}, onion powder, maltodextrin, salt, dextrose, sunflower oil, sugar, sweet whey powder (milk), potato starch, modified maize starch, acids (citric acid, lactic acid, malic acid), sour cream powder (milk)*, natural and nature identical flavourings onion powder and sour cream yeast extract, glucose syrup, four), emulsifier (E471) colour (annatto). milk.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Nesquik",
+    "ingredients": "sugar, natural defatted cocoa powder 23%, emulsifier (soy lecithin), salt, vitamins (c, d), natural aroma, cinnamon,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Arome MAGGI",
+    "ingredients": "flavors (wheat protein) water - salt - flavor enhancers : monosodium glutamate, inosinate disodium - sugar",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Sirop d'érable ambré goût riche",
+    "ingredients": "Pur sirop d'érable",
+    "nova_group": 2
+  },
+  {
+    "product_name": "Tartines campagne 450g",
+    "ingredients": "wheat flour* 57%, water, rapeseed oil, wheat gluten, yeast, durum wheat semolina, devitalized wheat sourdoughs, salt, natural flavouring (contains alcohol), preservative: calcium propionate, ree flour, roasted malted barley flour, deactivated yeast, roasted malted wheat flour, antioxidant: ascorbic acid, possible traces of eggs, soy and milk,* ingredient from french fair trade,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Nutella",
+    "ingredients": "sugar, palm oil, hazelnuts (13 %), low fat cocoa, skimmed milk powder (8,7%), emulsifier: lecithins ( soya ), vanillin,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "pain de mie grandes tranches spécial sandwich complet",
+    "ingredients": "61% farine de blé complet, eau, sucre, 3% farine de blé, huile de colza, sel, levure, farine de fève, arôme, alcool",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Seeded Sourdough Bread",
+    "ingredients": "Wheat Flour (Wheat Flour, Calcium Carbonate, Iron, Niacin, Thiamin), Water, MIXED SEEDS (10%) (Brown Linseed, Millet Seeds, Golden Linseed, Sunflower Seeds, Poppy Seeds, Pumpkin Seeds), Rye Flour, Malted Wheat, Salt, Wheat Bran, Malted Barley Flour,",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Granola L'Original",
+    "ingredients": "wheat flour 48%, milk chocolate 27% sugar, cocoa mass, cocoa butter, whey powder (from milk), skimmed milk powder, vegetable fats (palm, shea in varying proportions), concentrated butter, emulsifiers (soy lecithins, e476), lactose (milk), aromamel, vegetable oils (palm, copra), sugar, sugar syrup, wheat bran, baking powder (sodium carbonates,  ammonium carbonates), salt, wheat germ, acidity regulator (citric acid), may contain eggs, nuts, sesame,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Biscoff Creamy",
+    "ingredients": "wheat flour, sugar, vegetable oils (palm oil, rapeseed oil), golden syrup, baking powder (sodium acid carbonate), soy flour, salt, cinnamon, rapeseed oil, sugar, emulsifier (soy lecithin), acidifier (citric acid)",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Concentré de tomates Aicha",
+    "ingredients": "tomato, salt,",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Cracotte Céréales Complètes",
+    "ingredients": "cereals 98,3% [whole wheat flour 65,8%, rye flour, wheat flour 10,2%, rice flour, meatnut wheat flour, wheat semolina, buckwheat flour, barley flour], sugar, skimmed milk powder, salt, palm oil, wheat germs, emulsifier (sunflower lecithin),",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Fruit & Nut Mix",
+    "ingredients": "25% walnuts, 25% almonds, 25% sultanas raisins (24,9% sultanas raisins, sunflower oil), 25% cranberry preparation (15% cranberries, 9,8% sugar, sunflower oil),",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Runny Honey imp",
+    "ingredients": "honey",
+    "nova_group": 2
+  },
+  {
+    "product_name": "Ecuador dark chocolate",
+    "ingredients": "Cocoa Mass, Sugar, Cocoa Butter, Flavouring,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Skyr | Natural Fat Free | 0% Fat",
+    "ingredients": "skimmed  milk",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Chips",
+    "ingredients": "select potatoes, sunflower oil, sea salt. gluten-free.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Flora Buttery",
+    "ingredients": "vegetable oils (rapeseed, sunflower, linseed in variable proportions), water, coconut fat, emulsifier (sunflower lecithin), faba bean preparation, salt (1,3%), natural flavourings, colour (beta carotene),",
+    "nova_group": 4
+  },
+  {
+    "product_name": "wasa",
+    "ingredients": "Farine complète de SEIGLE (110 g*), sel.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Ricoré original",
+    "ingredients": "soluble coffee (34,3%), chicory fibre (oligofructose) (33%), soluble chicory (30,8%), magnesium sulphate,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Greek Style Yogurt",
+    "ingredients": "cream, skimmed milk retentate, microbial cultures,",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Henry's Sable Coco Biscuit 85G",
+    "ingredients": "Farine De Froment, Sucre, Sucre Inverti, Noix De Coco, Poudre De Lait, Lactosérum, Sel, Agents Levants Bicarbonate Dammonium, Bicarbonate De Sodium, Arôme Coco, Graisse Végétale.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Cracotte",
+    "ingredients": "cereals to 97,8 % (wheat flour 97,3 %, rye flour ), sugar, whey powder (milk ), palm oil, salt, mineral (diphosphate ferric), emulsifier (sunflower lecithin)",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Biscuit raisins",
+    "ingredients": "wheat flour 61.4%, rapeseed oil, brown cane sugar, grape paste 7%, wheat germ 5.2%, wheat starch, raisins 2.8%, wheat fibre, magnesium, emulsifier: rapeseed lecithins, natural flavour, baking powders (potassium tartrates, sodium carbonates), vitamins b1, b6, b9, d and e,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Seriously Good Times Mayonnaise",
+    "ingredients": "rapeseed oil 68%, water, pasteurized egg yolk* 5%, spirit vinegar, sugar, starch, salt, mustard seeds, spices, antioxidant (calcium disodium edta).",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Nesquik Cocoa",
+    "ingredients": "Sugar, Fat Reduced Cocoa Powder, Emulsifier From Plant Origin: Soya Lecithin, Salt, Vitamins (C, D), Natural Vanilla Flavor, Cinnamon",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Biscuits goût chocolat",
+    "ingredients": "Cereals (Wheat Flour (33%) - Wholemeal Wheat Flour (15%), Wholemeal Rye Flour, Wholemeal Barley Flour) - Sugar - Vegetable Fats (Palm, Palm Kernel, Rapeseed) - Fat Reduced Cocoa Powder (4.7%) - Starches (Wheat) - Glucose Syrup - Raising Agents: Ammonium Bicarbonate, Sodium Bicarbonate - Salt - Dried Skimmed Milk - Milk Solids - Emulsifier: Sunflower Lecithins - Flavourings. May Contain Traces of Nuts.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Everyday White Rolls",
+    "ingredients": "Wheat Flour (Wheat Flour, Calcium Carbonate, Iron, Niacin, Thiamin), Water, Rye Flour, Yeast, Fermented Wheat Flour, Salt, Flour Treatment Agent: Ascorbic Acid.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Organic Chicken Stock Cubes 8 Pack",
+    "ingredients": "Sea salt,organic potato starch, organic sustainable palm fat (palm oil), organic sugar, organic chicken fat (3.5%),organic  yeast extract, natural chicken flavour, organic chicken powder (1%), organic  spices and organic herbs (organic turmeric, organic black pepper, organic parsley,organic rosemary), organic onion",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Strawberry Jam",
+    "ingredients": "strawberries, sugar, cane sugar, concentrated lemon juice, gelling agent (fruit pectin),",
+    "nova_group": 4
+  },
+  {
+    "product_name": "digestives",
+    "ingredients": "Flour (55%) (Wheat Flour, Calcium, Iron, Niacin, Thiamin), Vegetable Oil (Palm), Wholemeal Wheat Flour (16%), Sugar, Partially Inverted Sugar Syrup, Raising Agents (Sodium Bicarbonate, Malic Acid, Ammonium Bicarbonate), Salt. For allergens, including cereals containing gluten, see ingredients in bold. May also contain Milk. BY APPOINTMENT TO HER MAJESTY THE QUEEN BISCUIT MANUFACTURERS UNITED BISCUITS (UIO LIMITED, LONDON FOR SUITABLE FEGETARIAN V Suitable for Vegans 360a4",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Harrys brioche tressee nature au sucre perle sans additifs 500g",
+    "ingredients": "wheat flour 52%, eggs 12%, water, rapeseed oil 11%, sugar 9%, glucose-fructose syrup, sugar beaded 2,4% (sugar, vegetable fat : shea butter, aroma), wheat gluten, yeast, flavourings including orange flower (contains alcohol), vegetable extracts for coloring (turmeric, paprika), salt, fiber of wheat, flour, malted barley extract, acerola, may contain traces of soy, milk, fruits nuts and sesame seeds,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Quaker Rolled Oats",
+    "ingredients": "100% rolled oats",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Tartines craquantes quinoa - pois chiche",
+    "ingredients": "rice flour* 50%, buckwheat flour* 25.5%, maize flour* 18%, teff flour* 6%, sea salt, *products from organic farming,",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Protein Cacahuetes🥜 & Chocolat🍫",
+    "ingredients": "roasted peanuts (39%), chicory root extract, isolated soy protein, chocolate pieces (8%) (sugar, cocoa paste, emulsifier: soy lecithin), sugar, vegetable fat: palm, whey (milk), sunflower oil, fructose, glucose syrup, peanut butter (2%), lean cocoa powder, tapioca starch, humectant: glycerol, salt, emulsifiers: sunflower and soybean lecithins,  natural aromas, maltodextrin allergens: see ingredients in bold, may contain nuts and sunflower seeds, cocoa butter contains 4 servings",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Crunchy Peanut Butter",
+    "ingredients": "roasted _peanuts_ 97%, sustainable palm oil, sea salt.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Brazil Nuts",
+    "ingredients": "Whole Brazil nuts",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Paysan Breton - Le Fromage Fouetté Madame Loïk - Nature au Sel de Guérande",
+    "ingredients": "fresh cheese, guérande salt (1.1%),",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Lightly Salted Low Fat Corn Cakes",
+    "ingredients": "corn (99.8%), sea salt (0.2%).\nMay contain sesame.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Aïn Ifran Eau minérale naturelle",
+    "ingredients": "mineral water",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Menguy's Beurre de cacahuètes creamy",
+    "ingredients": "roasted peanuts of the americas 86%, vegetable butter (salt, cocoa), sugar, salt,",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Eau minerale",
+    "ingredients": "Magnesium, Potassium, Bicarbonates, Sodium, Sulfates, Chlorides, Nitrates",
+    "nova_group": 1
+  },
+  {
+    "product_name": "100% mie complet 500g",
+    "ingredients": "flour full of wheat, and 37%, water, wheat flour, rapeseed oil, sugar, salt, flavour (contains alcohol), wheat gluten, rye flour and malted, yeast, vinegar, extract of acerola, may contain traces of eggs, soya, milk, nuts, sesame seeds,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Figolu",
+    "ingredients": "wheat flour 34%, fig paste 26%, sugar, palm oil, glucose syrup, partially inverted sugar syrup, salt, baking powder (sodium carbonates, ammonium carbonates), acidity corrector (citric acid)",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Crumpets",
+    "ingredients": "Wheat Flour (with Calcium, Iron, Niacin (B3) ,Thiamin (B1)), Water, Yeast, Raising Agents: E450, E500, E501; Salt, Sugar, Preservative: Calcium Propionate.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Nutritional Yeast Flakes",
+    "ingredients": "Dried inactive yeast (99%), Thiamine (B1), Riboflavin (B2), Niacin (B3), Pantothenic acid (B5), Pyridoxine (B6), Biotin (B7), Folic acid (B9) Cyanocobalamin (B12), Zinc sulfate.",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Krit krititas galletas saladas",
+    "ingredients": "_Wheat_ flour, vegetable oils (palm, high oleic sunflower), sugar, glucose-fructose syrup, _barley_ malt extract, salt, raising agents (ammonium and sodium carbonates), acidity regulator (calcium phosphate), yeast, flour treatment agent (sodium _metabisulphite_).",
+    "nova_group": 4
+  },
+  {
+    "product_name": "BjORG AMANDE ALMOND SANS SUGRES- NO SUGAR",
+    "ingredients": "almond milk (water, almonds 2.8%), rice starch, natural almond flavour, sea salt, stabilisers: guar gum, xanthan gum",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Digestive Avena Choco",
+    "ingredients": "oat flakes 34%, whole wheat flour 22%, dark chocolate drops 15% (sugar, cocoa paste, dextrose, cocoa butter, emulsifier (soy lecithin), flavourings), vegetable oil (high oleic sunflower) 14,5%, sugar, glucose and fructose syrup, raising agents (sodium acid carbonate, ammonium acid carbonate), salt,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Tartine doux",
+    "ingredients": "vegetable oils and fats non-hydrogenated 54 % (rapeseed, coconut, palm, palm kernel), water, emulsifiers : mono and diglycerides of fatty acids, sunflower lecithin, salt, natural flavourings, antioxidant : extracts of rosemary, concentrated lemon juice, colouring agents : annatto, curcumin, vitamin b1,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Délicieuse & Tropical Coco",
+    "ingredients": "Water, Coconut milk (5.3%) (Coconut cream, Water), Rice (3.3%), Calcium (Tri-calcium phosphate), Stabilisers (Guar gum, Gellan gum, Xanthan gum), Sea salt, Flavourings, Vitamins (B12, D2).",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Oméga 3® Doux",
+    "ingredients": "oils and stéarines plant 49 % (rapeseed, coconut, linseed, shea), water, emulsifiers (mono-and diglycerides of fatty acids, soy lecithin ), salt, flavourings, stabiliser (pectins), colour (beta-carotene), vitamin b1,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Crunchy avoine et miel",
+    "ingredients": "whole oats (59%), sugar, sunflower oil, honey (3%), salt, molasses, emulsifier: sunflower lecithin, baking powder: sodium bicarbonate,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Coca-Cola original taste",
+    "ingredients": "sparkling water, sugar, colouring (e150d), food (e308), natural flavourings (plant extracts),",
+    "nova_group": 4
+  },
+  {
+    "product_name": "kefir drink original",
+    "ingredients": "Pasteurised Cow’s Milk fermented with Live Kefir Cultures*. Bifidobacterium, Lactobacillus acidophilus, Lactobacillus plantarum, Lactobacillus casei, Lactobacillus rhamnosus",
+    "nova_group": 3
+  },
+  {
+    "product_name": "No. 6 Sourdough Majestic Malted",
+    "ingredients": "_Wheat_ Flour (_Wheat_ Flour, Calcium Carbonate, Iron, Niacin, Thiamin), Water, Roasted Malted _Rye_ (7%), _Rye_ Flour, Malted _Barley_ Flour (1%), Salt, Fermented _Wheat_ Flour, Malted _Wheat_ Flour.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Biscuit lait chocolat",
+    "ingredients": "wheat flour 53,2%, red cane sugar, rapeseed oil, chocolate chips 8,3% (cocoa paste, sugar, cocoa butter, emulsifier: soy lecithins), wheat germ 5,5%, lupin flour, fermented milk skimmed powder 2,6%, baking powders (potassium tartrates, sodium carbonates, ammonium carbonates), oat fibre, calcium, magnesium, natural flavour, sea salt, emulsifier: lecithins , wheat starch, vitamins (e, b6, b9),",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Natur mit Kokosnuss",
+    "ingredients": "_Soya_ base (Water, Hulled _soya_ beans (10.4%)), Coconut milk (4.3%) (Coconut cream, Water), Sugar, Calcium (Tri-calciumcitrate), Acidity regulators (Sodium citrates, Citric acid), Stabiliser (Pectins), Natural flavouring, Sea salt, Antioxidants (Tocopherol-rich extract, Fatty acid esters of ascorbic acid), Vitamins (B12, D2), Yogurt cultures (S. thermophilus, L. bulgaricus).",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Toffifee",
+    "ingredients": "sugar, vegetable fat (palm, shea), hazelnuts, glucose syrup, skimmed milk powder, humectant sorbitol syrup (e420), cocoa mass, condensed skimmed milk, condensed whey, lactose, fat-reduced cocoa, cocoa butter, butterfat, cane sugar syrup, whey powder (from milk), emulsifier soy lecithin (e322), salt, flavouring,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Fermented Coconut Yoghurt Alternative",
+    "ingredients": "Coconut Milk (67%), Coconut Water (28%), Corn Flour, Corn Fibre, Potato Flour, Fruit Pectin, Cultures (S. Thermophilus + L. Bulgaricus, Lactobacillus Acidophilus, Bifidobacterium Lactis)",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Crunchy Avoine & Chocolat Noir x 5 x 2 barres de 21 g",
+    "ingredients": "wholemeal oats (55%), sugar, sunflower oil, dark chocolate chips (8%) (cocoa paste, sugar, emulsifier: soy lecithin, natural vanilla flavor), lean cocoa powder, honey, salt, molasses, emulsifier: sunflower lecithin, lifting powder: sodium bicarbonate, natural flavor,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Dark Rye Sourdough",
+    "ingredients": "wheat flour (wheat flour, calcium carbonate, iron, niacin, thiamin), rye flour, water, wheat gluten, molasses, salt, malted barley flour,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Cookie🍪 cacao pépites Sans Sucre",
+    "ingredients": "wheat flour , sweetener: maltitol,canola oil, chocolate chip malitol 11% (sweetener: maltitol, cocoa paste, emulsifier: soya lecithin , lean cocoa powder, natural flavour of vanilla), fiber of wheat , lean cocoa powder 4%, its d' oats , sea salt, emulsifier: sunflower lecithin, natural flavor, baking powders (ammonium carbonate, carbonate sodium acid), sweetener: sucralose,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Organic Natural Yoghurt",
+    "ingredients": "Organic Milk, bifidobacterium live culture",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Fage Total 0% Yogurt",
+    "ingredients": "Pasteurised skimmed milk, cultures (L. Bulgaricus, S. Thermophilus, L.Acidophilus, Bifidus, L. Casei)",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Ramona's Heavenly Houmous",
+    "ingredients": "COOKED CHICKPEAS (66%) (WATER, CHICKPEAS), RAPESEED OIL, WATER, TAHINI (SESAME SEED PASTE), SALT, ACIDITY REGULATOR: CITRIC ACID, MODIFIED MAIZE STARCH, GARLIC POWDER, PRESERVATIVE POTASSIUM SORBATE, SPICES.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Corn Flakes",
+    "ingredients": "corn, sugar, aroma of malt of barley, salt, vitamins and minerals : vitamin b3/pp, vitamin b6, vitamin b2, vitamin b1, vitamin b9, vitamin d, vitamin b12, iron,",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Biscoff",
+    "ingredients": "wheat  flour, sugar, vegetable oils (palm, rapeseed), candy sugar syrup, raising agent (sodium hydrogen carbonate),  soya  flour, salt, cinnamon",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Dark milk chocolate",
+    "ingredients": "Dried Whole _Milk_, Cocoa Mass, Cocoa Butter, Sugar.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Biscuit soja orange",
+    "ingredients": "wheat flour 57,8%, red cane sugar, rapeseed oil, soy flakes 7%, wheat germ 5,3%, dehydrated oranges 1,5%, magnesium, emulsifier: rapeseed lecithins, sugar, calcium, starch, oat fibre, sea salt, uptake powders (citric acid, sodium carbonates, ammonium carbonates), natural orange flavour, milk proteins, wheat starch, vitamins b1, b5, b6, b9, pp, e (lactose , milk proteins), made in a workshop that uses nuts,     lupin , sesame and eggs,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Sablés Anglais L'Original",
+    "ingredients": "flour (55%) (wheat flour, calcium, iron, niacin, thiamine), palm oil, whole wheat flour (16%), sugar, baking powders (sodium carbonates, malic acid, ammonium carbonates), inverted sugar syrup, salt. may also contain milk.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "petit déjeuner miel et pépites de chocolat",
+    "ingredients": "17 %), tłuszcz kakaowy, miazga kakaowa, odtłuszczone LASKOWYCH, aromat. Masa kakaowa w czekoladzie us, LAZD (17%), kakavos sviestas, trinta kakava, nugriebto VRIESUT ji medžiaga. Pieniniame šokolade is Alpių pieno Sviests, kakao masa, VAJPIENA pulveris, sukalu pulveris Sokolade no Alpu piena kakao saturs vismaz 33%. VAR SATURET CITUS PUUPÄHKLID (17%), kakaovõi, kakaomass, lossipulber (PIIMAST), maitseaine. Alpi piimast valmistatud piimašokolaad, kakaosisaldus a butter, cocoa mass, skimmed MILK powder, whey powder (from the Alpine milk chocolate. Milk solids: 18% minimum in the Alpine e270 g 4x Snack COCOA Mindfully 7 622210 703569",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Multiseed Wholemeal Farmhouse Loaf",
+    "ingredients": "Wholemeal Wheat Flour, Water, Mixed Seeds (14%) (Sunflower Seeds, Brown Linseed, Millet, Poppy Seeds), Wheat Gluten, Sugar, Yeast, Fermented Wheat Flour, Salt, Soya Flour, Rapeseed Oil, Spirit Vinegar, Malted Barley Flour, Malted Wheat Flour, Rye Flour, Palm Oil, Flour Treatment Agent: Ascorbic Acid.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "P'tit Nature Complet",
+    "ingredients": "whole wheat flour * 76,7%, unrefined cane sugar*, rapeseed oil*, wheat starch*, baking powder: ammonium carbonates, sea salt, natural vanilla flavour, antioxidant: rosemary extracts*, * organic ingredients,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Eau minérale naturelle",
+    "ingredients": "natural mineral water",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Haferdrink Barista",
+    "ingredients": "Energy, sugar, fat, of which saturated fatty acids, carbohydrates, of which sugar, dietary fiber, salt, protein, vitamin D, riboflavin, vitamin B12, calcium, iodine.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Excellence À la Pointe de Fleur de Sel Noir",
+    "ingredients": "Sugar, cocoa mass, cocoa butter, anhydrous _milk_ fat, emulsifier (_soya_ lecithin), sea salt (0,3%), flavouring: vanillin.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Spaghetti No: 5",
+    "ingredients": "durum wheat semolina, water.",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Excellence Noir Corsé 78% Cacao",
+    "ingredients": "cocoa paste, cocoa butter, sugar, lean cocoa, anhydrous milk fat, may contain hazelnuts, almonds, other nuts, milk and soy,",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Pâte à tartiner",
+    "ingredients": "sugar, sunflower oil, hazelnuts (13%), lean cocoa powder (7%), skimmed milk powder, whey (from milk) powder, lactose (from milk), cocoa butter, emulsifier (sunflower lecithin), natural vanilla flavour,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "White Sourdough",
+    "ingredients": "wheat flour (wheat flour, calcium carbonate, iron, niacin, thiamin), water, rapeseed oil, rye flour, fermented wheat flour, salt, flour treatment agent ( ascorbic acid) rice flour",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Tomato Ketchup BIO",
+    "ingredients": "tomatoes (180 g per 100 g of ketchup), sugar, vinegar, salt, spices (contain celery), onion powder, garlic powder,",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Pain de mie Bio grandes tranches céréales & graines 500g",
+    "ingredients": "wheat flour 54%, water, rapeseed oil, yeast, red cane sugar, shelled sunflower seeds 3.3%, cider vinegar, brown flaxseed 2.7%, wheat flakes - 2.7%, rye flour - 1.6%, shelled millet seeds 1.6%, wheat gluten, salt, roasted malted barley flour - 0.3%, flour processing agent: ascorbic acid,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Flocons d'avoine complète",
+    "ingredients": "100 % oats",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Pain grillé au blé complet",
+    "ingredients": "wheat flour 87.9%, whole wheat flour 13.3%, yeast, palm oil, glucose-fructose syrup, salt, malted wheat flour, flour processing agent (ascorbic acid), acidifying (lactic acid), rye flour, wheat ferments,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "St Môret",
+    "ingredients": "pasteurized milk and cream (origin: france), milk protein, salt, made in a workshop using nuts and goat's milk",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Alvalle Gazpacho l'original",
+    "ingredients": "tomato, pepper, cucumber, onion, extra virgin olive oil (2.6%), wine vinegar, salt, garlic, lemon juice,",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Cacao",
+    "ingredients": "cocoa powder",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Pringles Original",
+    "ingredients": "Dehydrated potatoes, vegetable ois (su portions, wheat flour, corn flour, rice flour, maltodextrin, emulsifier (E471), salt, colour betre: see bottom (BB). Packaged in a protective atmosphere.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Organic Piadina 4 Wholeblend Flatbreads with Extra Virgin Olive Oil",
+    "ingredients": "Wholemeal Wheat Flour (35%)*, Wheat Flour&quot;, Water, Extra Virgin Olive Oil (8%)*, Salt. Organic.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Lentil & Pea Veggie Cakes - Beetroot & Balsamic",
+    "ingredients": "Lentil Flour 76%, Rapeseed Oil, Beetroot, Balsamic Seasoning 7.2% (Sugar, Salt, Onion, Natural Flavour, Beetroot Red 8%, Garlic, Black Pepper, Balsamic Vinegar 0.7%), Green Peas 5.7%",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Star moutarde",
+    "ingredients": "water, mustard seeds, table vinegar, salt, soybean oil, stabilizers (e412, eă15), preservative e224 and antioxidant e330",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Fourrés Chocolat Au Lait",
+    "ingredients": "_wheat_ flour* 39%, milk chocolate* 25% (unrefined cane sugar*, cocoa butter*, whole _milk_* powder, cocoa paste*), unrefined brown cane sugar*, whole _wheat_ flour* 15%, oleic sunflower oil*, natural vanilla flavour, skimmed _milk_* powder, unrefined sea salt, baking powders: ammonium carbonates,  sodium carbonates, thickener: acacia gum*, antioxidant: rosemary extract*,\r\n* organic ingredients",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Copos de avena",
+    "ingredients": "oats",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Maizena Fleur de Maïs Sans Gluten 400g",
+    "ingredients": "corn starch",
+    "nova_group": 2
+  },
+  {
+    "product_name": "NESQUIK Moins de Sucres",
+    "ingredients": "low-fat cocoa powder (28%), soluble corn fibre, sugars, oat flour**, emulsifier (soy lecithin), natural flavours, vitamins (c, d), cinnamon, **gluten free,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Ratatouille Cuisinée à la Provençale Cassegrain 380g",
+    "ingredients": "Dés d'aubergines préfrites (aubergines, huile de tournesol), dés de courgettes, purée de tomates mi-réduite 20% (acidifiant : acide citrique), dés d'oignons, dés de poivrons rouges, double concentré de tomates 3%, huile d'olive vierge extra 2%, sucre 1,5%, sel, ail, jus con - centré de citron, farine de BLÉ, thym 0,1%",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Authentic Greek Yogurt",
+    "ingredients": "greek yogurt",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Dan up",
+    "ingredients": "milk without whipped cream, milk powder without whipped cream, milky proteins, whipped cream, butter, coagulant (starch), flavor, yeast for yogurt,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Crunchy Peanut Butter",
+    "ingredients": "Roasted _Peanuts_ (100%).",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Pure Irish Butter",
+    "ingredients": "Cream, Salt (1.8%).",
+    "nova_group": 2
+  },
+  {
+    "product_name": "Real Mayonnaise",
+    "ingredients": "Rapeseed Oil (75%), Free Range Pasteurised Whole Egg (12%), Water, Extra Virgin Olive Oil (5%), Unrefined Raw Cane Sugar, Acid: Acetic Acid, Sea Salt, Mustard",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Chickpeas In Water",
+    "ingredients": "chickpeas, water, antioxidant (ascorbic acid).",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Chocolate Negro",
+    "ingredients": "مكونات / ingredients / ingredients chocolate negro 85% cacao, ingredients: pasta de cacao, cacao desgrasado en polvo, azúcar, manteca de cacao, leche en polvo, pasta de almendras y avellanas, emulgentes (lecitinas (soy, girasol)), y aroma, cacao 85% mínimo, puede contener trazas de otros frutos de cáscara, conservar el producto en lugar fresco, seco y carente de olores,temperatura óptima de conservación:  18°c, dark chocolate 85% cocoa, ingredients: cocoa mass, defatted cocoa powder, sugar, cocoa butter, milk powder, almond and hazelnut paste, emulsifiers (lecithins (soy, toumeso!)) and flavouring, cocoa 85% minimum, may contain traces of other nuts, store the product in a cool, dry and odourless place, optimal storage temperature:  18°c, شوكولاتة داكنة دارك % 85% كاكاو المكونات عجينة الكاكاو مسحوق الكاكاو الخالي من الدسم، زبدة الكاكاو، سكر، مسحوق الحليب عجينة اللوز و البندق مستحلبات لستين ( الصوجا، عباد الشمس)) نكهات, الكاكاو 85% الحد الأدنى في الشكولاتة, قد يحتوي على آثار فواكه جافة أخرى, يحفظ المنتج في مكان بارد وجاف وخالي من الروائح درجة حرارة التخزين المثلى:  18 درجة مئوية, nutritional information / nutritional information / معلومات غذائية por / pour por porción / % ir por 10g porción*/ 100g",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Chicorée soluble nature",
+    "ingredients": "100% soluble chicory",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Star moutarde 200 g",
+    "ingredients": "water, sesame seeds, salt, citric acid",
+    "nova_group": 3
+  },
+  {
+    "product_name": "LINDT EXCELLENCE 100% COCOA",
+    "ingredients": "cocoa mass, cocoa butter, fat-reduced cocoa",
+    "nova_group": 3
+  },
+  {
+    "product_name": "180G C OR NOIR NOISETTE",
+    "ingredients": "sugar, cocoa paste, hazelnuts (24 %), cocoa butter, concentrated butter, emulsifier (soy lecithin ), flavour, skimmed milk powder,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "simply nutty muesli",
+    "ingredients": "wholegrain oat flakes,  chopped dates, barley flakes, wholegrain wheat flakes, chopped roasted hazelnuts, whole almonds, chopped brazil nuts, sunflower seeds",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Le Choco",
+    "ingredients": "chocolate powder 98% (sugar, cocoa), emulsifier: soy lecithin, natural flavour, cinnamon,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "HP Sauce Original imp",
+    "ingredients": "Tomatoes, Malt Vinegar (from _Barley_), Molasses, Glucose-Fructose Syrup, Spirit vinegar, Sugar, Dates, Modified Cornflour, _Rye_ Flour, Salt, Spices, Flavourings, Tamarind",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Classic Torinesi Breadsticks",
+    "ingredients": "Wheat Flour, Extra Virgin Olive Oil (7%), Malted Barley Flour, Salt, Yeast.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Harrys pain de mie 100% mie nature sans croute 500g",
+    "ingredients": "wheat flour 63%, water, sugar, rapeseed oil, salt, vinegar, yeast, flour of beans, wheat gluten, flavor (contains alcohol), extract of acerola, may contain traces of eggs, soya, milk, fruit shell, sesame seeds,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Pain de mie grandes tranches Toastiligne complet",
+    "ingredients": "whole wheat flour, water, wheat gluten, yeast, salt, wheat flour, vinegar, calcium propionate preservative, mono - and diglycerides emulsifier (of plant origin), ascorbic acid, fair trade ingredients",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Oméga 3 Doux Tartine & Cuisson",
+    "ingredients": "vegetable oils and stearins 52% (colza 30,1%, palm, flax 5,4%, palm), water, emulsifier (soy lecithin), salt, aromas, dye (beta-carotene), vitamin b1,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Wholemeal Medium Sliced",
+    "ingredients": "Wholemeal Wheat Flour, Water, Yeast, Vegetable Oils (Rapeseed and Sustainable Palm), Salt, Wheat Gluten, Emulsifiers: E471, E481, E472e; Soya Flour, Preservative: Calcium Propionate; Flour Treatment Agent: Ascorbic Acid (Vitamin C)",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Puy Lentils & French green lentils",
+    "ingredients": "Puy Lentils (97%) (Water, Puy Lentils), Onion, Olive Oil, Bay Leaf Powder.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Bitesize shredded wheat",
+    "ingredients": "Whole Grain Wheat (100%)",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Doce Extra Morango",
+    "ingredients": "sugar, 50% strawberries, citric acid, pectins",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Poudre stevia",
+    "ingredients": "charge agent: erythritol, sweetener: steviol glycosides (stevia plant extract), natural aromas,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "nutella",
+    "ingredients": "sugar, palm oil,  hazelnuts  (13%), skimmed  milk  powder (8,7 %), lean cocoa (7,4 %), emulsifier: lecithins ( soya ), vanillin,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Anchor spreadable",
+    "ingredients": "Anchor Butter (50%) (Milk), Rapeseed Oil (29%), Water, Salt (1.1%), Colour (Beta Carotene)",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Barres de fruits secs & noix Myrtilles",
+    "ingredients": "dates 58%,\r\n_cashew nuts_ 15%,\r\nraisins 15%,\r\n_almonds_ 10%,\r\nblueberries 2%,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Hand finished seeded sourdough bread",
+    "ingredients": "Wheat Flour (Wheat Flour, Calcium carbonate, Niacin, Iron, Thiamin), Water, Sunflower Seeds (4%), Brown Linseed (2%), Rapeseed Oil, Rice Flour, Millet Seeds (2%), Rye Flour, Poppy Seeds (1%), Fermented Wheat Flour, Salt, Pumpkin Seeds (1%).",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Goûter 4S Saveur pommes",
+    "ingredients": "wheat flour 71.6%, rapeseed oil 16.2%, concentrated apple juice 9.4%, apple semolina 4.2% (wheat starch), barley malt extract, chicory fiber: fructooligosaccharides, rice, natural apricot flavor with other natural flavors, apple extract 0.5%, natural apple flavor with other natural flavors, baking powder: potassium carbonates, emulsifier:  rapeseed lecithins, acidifier: malic acid, oats, milk proteins, barley malt syrup, barley,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Wheat Biscuits",
+    "ingredients": "Wheat (95%), Malted Barley Extract, Sugar, Salt, Niacin, Iron, Riboflavin, Thiamin, Folic Acid. Allergy Advice",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Super Seedy & Nutty Granola",
+    "ingredients": "Wholegrain Oats (60%), Dates, Chicory Root Fibre, Seeds (5%) (Pumpkin, Sunflower, Brown Linseed), Nuts (4%) (Skin on Almonds, Cashew Nuts), Extra Virgin Olive Oil, Dried Carrot, Puffed Brown Rice, Quinoa, Natural Flavouring.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Protein Cocoa Hazelnut Bars",
+    "ingredients": "Dates (38%), Peanuts (35%), Chicory fibre (10%), Peanut flour (8%), Hazelnuts (5%), Fat-reduced cocoa powder (3%).",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Vegan Spread",
+    "ingredients": "Plant oils (rapeseed, sunflower), water, coconut fat, salt (1.3%), plant based emulsifier (lecithin), faba bean preparation, natural flavourings, vitamin A.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Pâte à tartiner noisette du Lot et Garonne cacao",
+    "ingredients": "sugar, hazel-nuts of the lot and garonne 16 %, milk powder , coconut oil, cocoa powder 7 %, rapeseed oil, emulsifier: sunflower lecithin, aroma vanilla,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Majoneesi",
+    "ingredients": "Rapsolje 78%, vann, EGG OG EGGEPLOMME 7,9%, eddik, salt, sukker,  sitronjuicekonsentrat, antioxidant (E 385), aroma, paprikaekstrakt",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Petites Madeleines",
+    "ingredients": "wheat flour (32%), rapeseed oil, non-hydrogenated, sugar, eggs from hens raised outdoors (16%), stabilizer: glycerol, glucose-fructose syrup, fresh milk semi-skimmed pasteurized (5%), baking powders: diphosphates and carbonates of sodium (wheat), salt, flavour, contains soy, traces of any nuts,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Kéfir natural sabor suave",
+    "ingredients": "milk, cream, skimmed milk powder and ferments",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Cream of tomato soup imp",
+    "ingredients": "Tomatoes (89%), Water, Modified Cornflour Sugar, Rapeseed Oil, Dried Skimmed Milk, Salt, Cream (Milk), Milk Proteins, Acidity Regulator - Citric Acid, Spice Extracts, Herb Extract",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Sea salt & cider vinegar chips",
+    "ingredients": "Potatoes, sunflower oil, sea salt, sugar, dried apple cider vinegar, dried spirit vinegar, natural flavouring, dried BARLEY malt vinegar, potato starch, potato maltodextrin, apple juice powder, antioxidant (extracts of rosemary).",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Nescafe classic",
+    "ingredients": "100% coffee",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Heinz [Seriously] Good Mayonnaise",
+    "ingredients": "Rapeseed Oil (68%), Water, Pasteurised Free Range Egg Yolk (5%), Spirit Vinegar, Sugar, Starch, Salt, Mustard Seeds, Spices, Antioxidant (Calcium Disodium EDTA)",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Muesli avoine chocolat bio",
+    "ingredients": "whole oatmeal 45%, crispy oatmeal - 33% (whole oats - 26%, honey), chocolate corn petals 7% [corn petals, raw cane sugar, sea salt, butt malt, raw cane sugar, cocoa butter, cocoa paste, whole milk powder, coating agent: gum arabic], chocolate 7% (cocoa paste, raw cane sugar) , cocoa butter), whole spelt flakes (wheat) 5%, cocoa cents 3% (wheat flour,  raw cane sugar, oatmeal, lean cocoa powder, barley malt flour), \r\norganic ingredients,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Tomato Ketchup 910g",
+    "ingredients": "tomato (148 g per 100 g of tomato ketchup), vinegar, sugar, salt, extracts of herbs and spices (contain celery ), spice,",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Bueno White",
+    "ingredients": "white chocolate (cocoa butter, sugar, skimmed milk powder, concentrated butter, emulsifier: lecithins (soy), vanillin), sugar, palm oil, wheat flour, skimmed milk powder, whole milk powder, hazelnuts, whey powder, starch, fat reduced cocoa, sunflower oil, milk proteins, emulsifier: lecithins (soy), raising agents (ammonium hydrogen carbonate, sodium hydrogen carbonate), flavourings, salt",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Finn Crisp - Original",
+    "ingredients": "Whole grain rye flour, sourdough 25% (whole grain rye flour, water), salt, yeast, soy lecithin.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Príncipe crema de chocolate",
+    "ingredients": "cereals 49,1% (wheat flour 34%, whole wheat flour 15,1%), sugar, palm fat, nabina oil, 4,6% degreased cocoa powder, glucose syrup, wheat starch, lactose and milk prostheins, gasificants (ammonium acid carbonate, sodium acid carbonate, disodium diphosphate), emulgent (soy lecithin, sunflower lecithin), salt, skim milk powder, whey permeate aroma",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Greek Style Yoghurt",
+    "ingredients": "MILK",
+    "nova_group": 1
+  },
+  {
+    "product_name": "meat feast pizza",
+    "ingredients": "Turkey, Salted Jersey Butter (4%)(Butter (Milk), Salt), Cornish Sea Salt(1%), Dextrose.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "6 Wraps blé complet",
+    "ingredients": "whole wheat flour (68%), water, stabilizer: glycerol, sunflower oil, emulsifier: mono - and diglycerides of fatty acids, dextrose, baking powders: sodium acid carbonate, diphosphates, salt,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Fermentiertes Sojaprodukt, Ungesüßt",
+    "ingredients": "Water, hulled soya beans (10,7%), calcium (tri-calciumcitrate), acidity regulators (sodium citrates, citric acid), stabiliser (pectins), natural flavouring, sea salt, antioxidants (tocopherol-rich extract, fatty acid esters of ascorbic acid), vitamins (b12, d2), yogurt cultures (s, thermophilus, l,bulgaricus).",
+    "nova_group": 4
+  },
+  {
+    "product_name": "NESQUIK Cacao",
+    "ingredients": "sugar, lean cocoa powder 23%*, emulsifier: soy lecithin, salt, vitamins: c, d, natural flavor, cinnamon,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Caprice des dieux",
+    "ingredients": "pasteurized cow's milk and cream from france, salt, lactic ferments (milk)",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Le Goût Primeur format familial",
+    "ingredients": "pasteurized milk and cream (origin: france), milk protein, salt,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Sour Cream & Onion",
+    "ingredients": "Dehydrated potatoes, vegetable oils (sunflower, palm, corn) in varying proportions, wheat flour, corn flour, rice flour, sour cream & onion seasoning (onion powder, wheat starch, maltodextrin, flavour enhancers {monosodium glutamate, disodium guanylate, disodium inosinate), dextrose, sunflower oil, salt, flavourings (milk), sugar, sour cream powder (milk), modified maize starch, sweet whey powder (milk), glucose syrup, acids (citric acid, lactic acid, malic acid), milk proteins), maltodextrin, emulsifier (E471), salt, colour (annatto norbixin).",
+    "nova_group": 4
+  },
+  {
+    "product_name": "napolitain",
+    "ingredients": "wheat flour 24%, sugar, palm oil, glucose-fructose syrup, eggs 7.5%, chocolate powder 6.5% (sugar, cocoa powder), stabilizers (glycerol, sorbitol), whey powder (milk), starches, glucose syrup, flavourings (contains alcohol), lean cocoa powder, rapeseed oil, baking powders (ammonium carbonates, diphosphates, sodium carbonates), cocoa butter, salt,  shea fat, skimmed milk powder, emulsifiers (e472b, e472a, soy lecithins, e471, e473), thickener (xanthan gum), dye (e160a), concentrated butter, acidity regulators (sodium citrates, citric acid, tartaric acid), preservative (potassium sorbate),",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Shot de gingembre bio",
+    "ingredients": "Ginger Juice 25%, Lemon Juice 10%, Apple Juice 65%, Antioxidant: Ascorbic Acid.",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Malt Wheats",
+    "ingredients": "Wholewheat Flour, Sugar, Malted Barley Extract, Partially Inverted Sugar Syrup, Salt, Niacin, Iron, Pantothenic Acid, Thiamin, Riboflavin, Vitamin B6, Folic Acid, Vitamin B12.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "PROPERCHIPS Sea Salt Lentil Chips",
+    "ingredients": "Lentil flour (30%), potato starch, vegetable oils (sunflower, rapeseed), corn flour, salt.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "PRESIDENT CAMEMBERT 250g",
+    "ingredients": "milk (origin france), lactic and ripening ferments, salt,",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Muesli",
+    "ingredients": "Wholegrain Wheat, Rolled Oats, Raisins, Hazelnuts, Almonds",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Nocciolata - Pâte à tartiner au cacao et noisettes",
+    "ingredients": "raw sugar*, hazelnut paste* 19,5%, sunflower oil*, low-fat cocoa powder* 11%, cocoa butter*, emulsifier: soy lecithin* vanilla extract*, *organic, may contain other nuts (almonds, walnuts, pistachios),",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Crispy minis",
+    "ingredients": "Wholegrain _Wheat_ 88%, Plain Chocolate 12% (Sugar, Cocoa Mass, Cocoa Butter, Emulsifier: Soya Lecithin, Flavouring), Sugar, Salt, Flavouring, Iron, Niacin, Thiamin (B1), Riboflavin (B2), Folic Acid, Vitamin D.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Grilletine au froment sans sucres ajoutés",
+    "ingredients": "Farine de BLÉ 83% - Édulcorant : maltitol - Huile de tournesol - Levure boulangère - GLUTEN de blé - Sel - Minéraux de mer (potassium, magnésium, calcium) - Farine de BLÉ malté - Fibre de BLÉ - Agent de traitement de la farine: acide ascorbique. *Contient des sucres naturellement présents. Ce produit contient du BLÉ et du GLUTEN. Ce produit a pu être en contact avec des œufs, des fruits à coque, du lait, des graines de sésame et du soja.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Nesquik",
+    "ingredients": "sugar, low-fat cocoa powder (23%)*, emulsifier: soy lecithin, salt, vitamins (c, d), natural flavor, cinnamon, *rainforest alliance certified mass balance www,ra,org/en,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Seeded Batch",
+    "ingredients": "Wheat Flour [with Calcium, Iron, Niacin (B3) and Thiamin (B1)], Water, Seed Mix (15%) (Sesame Seed, Brown Linseed, Sunflower Seed, Millet Seed, Poppy Seed), Yeast, Malted Barley Flour, Vegetable Oils (Rapeseed and Sustainable Palm), Sugar, Salt, Wheat Gluten, Soya Flour, Emulsifiers: E472e, E471, E481; Preservative: Calcium Propionate; Flour Treatment Agent: Ascorbic Acid (Vitamin C).",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Be Nuts! Pâte à tartiner Cacahuète",
+    "ingredients": "roasted peanuts 85%, sugar, cocoa butter, sunflower oil, salt, vanilla extract, emulsifier: sunflower lecithin,\r\n\r\nmay contain nuts and sesame seeds,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Pringles Original",
+    "ingredients": "dried potato, vegetable oils (sunflower, corn), rice flour, starch of wheat, corn flour, emulsifier (e471), maltodextrin, salt, yeast extract, yeast powder, colour (annatto),",
+    "nova_group": 4
+  },
+  {
+    "product_name": "63% fat spread with buttermilk",
+    "ingredients": "Vegetable oils in varying proportions (Sustainable palm, Rapeseed), Buttermilk, Water, Salt, Natural flavor, Colour (Carotenes).",
+    "nova_group": 4
+  },
+  {
+    "product_name": "The Original Crunchy Rye Breads",
+    "ingredients": "Wholegrain RYE Flour, RYE Flour, Salt",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Kefir",
+    "ingredients": "Pasteurised Cows Milk fermented with live Kefir Cultures (Bifidobacterium, Lactobacillus acidophilus, Lactobacillus casei, Lactobacillus rhamnosus)",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Blueberry Muffin Myrtilles",
+    "ingredients": "Dates 58%, _Cashews_ 15%, Raisins 15%, _Almonds_ 10%, Blueberries 2%, Natural Flavouring",
+    "nova_group": 4
+  },
+  {
+    "product_name": "5% Greek Yoghurt",
+    "ingredients": "pasteurised skimmed milk, cream (milk), live active yoghurt cultures (l. bulgaricus, s. thermophilus, l. acidophilus, bifidus, l. casei)",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Lurpak Lighter",
+    "ingredients": "Butter (40%) (milk), water, rapeseed oil, salt",
+    "nova_group": 2
+  },
+  {
+    "product_name": "Coca-Cola slim 25cl",
+    "ingredients": "water, sugar, carbon dioxide, color (caramel E150d), phosphoric acid, caffeine, natural flavors",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Raspberry Conserve",
+    "ingredients": "raspberries, sugar, brown cane sugar, concentrated lemon juice, gelling agent: fruit pectin",
+    "nova_group": 4
+  },
+  {
+    "product_name": "CHOCAPIC BIO Céréales 375g",
+    "ingredients": "whole ble flour* 33.0%*, chocolate powder 26.5% (sugar*, cocoa powder*), ble flour*, cornmeal*, glucose syrup*, orge malt extract*, sunflower oil*, salt, vanilla flavour, natural cinnamon flavour, *ingredients from organic farming, may contain milk and nuts,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Tasty Wholemeal Medium",
+    "ingredients": "wholemeal flour (wheat), water, caramelised sugar, yeast, wheat protein, wheat flour (with added calcium, iron, niacin, thiamin), salt, soya flour, vegetable oil (palm, rapeseed), preservative: e282, emulsifiers: e472e, e471, flour treatment agent: ascorbic acid,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Levure chimique en poudre",
+    "ingredients": "ingredients sodium pyrophosphate, sodium bicarbonate, starch, may contain traces of sulphites،،, ' آثار,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Les Tranches Végé Pois chiches",
+    "ingredients": "water*, chickpeas (from france) 19.6%, egg white powder, rapeseed oil, starches, broth (water, carrots, onions, aromatic plants, celery, salt, rapeseed oil, spices), plant extract, salt, natural flavourings, preservative: buffered vinegar, pepper, colour: ordinary caramel,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Belvita Original Petit-Déjeuner miel et pépites de chocolat",
+    "ingredients": "cereals 60,4% (full grain 40,4% (whole wheat flour 20,3%, oatmeal 10,8%, whole barley flour 4,9%, whole rye flour 3,4%, wholemeal spelt flour (wheat) 1%), wheat flour 20%, sugar, rapeseed oil, chocolate chips 8,6% (sugar, cocoa paste, cocoa butter, emulsifier (soy lecithin)), flower honey 5,1%, glucose-fructose syrup, upright powder (sodium acid carbonate , disodium diphosphate, ammonium acid carbonate),  salt, emulsifiers (soy lecithin, e472e) , minerals (magnesium carbonate, elemental iron), skimmed milk powder, aroma, vitamins (vitamin e, vitamin b1 (thiamine)),",
+    "nova_group": 4
+  },
+  {
+    "product_name": "50/50 Medium Bread",
+    "ingredients": "_wheat_ flour 33% (with calcium, iron, niacin (b3), thiamin (b1)), wholemeal _wheat_ flour 33%, water, yeast, salt, vegetable oils (rapeseed, sustainable palm), vinegar, sustainable _soya_ flour, emulsifier (e472e), preservative (calcium propionate), flour treatment agent (ascorbic acid (vitamin c)).",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Baked Beans in a Rich Tomato Sauce",
+    "ingredients": "haricot beans 50%, tomato 35%, water, sugar, modified maize starch, salt, onion powder, ground paprika, flavourings, paprika extract,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Middle Eastern Plant-Based Falafels",
+    "ingredients": "Chickpeas (58%), Onion (11%), Seasoning [Wheat Flour (Wheat Flour, Calcium Carbonate, Iron, Niacin & Thiamine), Salt, Sugar, Cumin (0.3%), Coriander (0.3%), Parsley, Black Pepper, Raising Agent: Sodium Bicarbonate], Rapeseed Oil, Breadcrumb [Wheat Flour (Wheat Flour, Calcium Carbonate, Iron, Niacin & Thiamine), Salt, Yeast] , Parsley, Coriander (0.8%), Garlic Purée.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Super Seeded Oatcakes",
+    "ingredients": "Organic Wholegrain Oats (74%), Organic Brown Flaxseed (8%), Organic Sunflower Seeds (6%), Organic Sustainable Palm Fruit Oil, Organic Sunflower Oil, Organic Chia Seeds (Salvia hispanica) (2%), Sea Salt, Raising Agent: Sodium Bicarbonate\n\nContains gluten",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Piadina",
+    "ingredients": "Durum Wheat Flour, Water, Extra Virgin Olive Oil, Salt.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Céréales Chocapic",
+    "ingredients": "whole wheat 35.0%, chocolate powder 22.5% (, cocoa powder), wheat flour 17.0%, cornmeal, glucose syrup, , barley malt extract (barley, malted barley), contains sunflower and/or palm oil, , emulsifier: , , natural flavours,  iron, vitamins b3, b5, d, b6, b1, b2 and b9, may contain milk and nuts.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Véritable Petit Écolier Chocolat au Lait",
+    "ingredients": "small butter 52%: wheat flour 68,1%, sugar, pastry butter 14,7%, skimmed milk powder, baking powder (ammonium acid carbonate, sodium acid carbonate, disodium diphosphate), salt, acidity regulator (citric acid),\r\n\r\nmilk chocolate 48%: sugar, cocoa butter, cocoa mass, skimmed milk powder, glucose syrup, pastry butter, emulsifier (soy lecithin), vanilla flavour,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Grilletines blé complet",
+    "ingredients": "wheat  flour 62%, wholegrain cereals 16% (whole  wheat  flour 15%, whole  rye  flour 1%), sunflower oil, sugar,  wheat  bran, yeast, wheat  gluten , skimmed  milk  powder, malted  barley  flour, salt,  barley  malt extract,  wheat  semolina, emulsifiers: mono - and diglycerides of fatty acids, flour treatment agent: ascorbic acid",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Levure",
+    "ingredients": "Yeast, Emulsifier (E491/SIN491)",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Low Sugar Nuts & Seeds Granola imp",
+    "ingredients": "Wholegrain oat flakes (67%), nuts (10%) [cashew nut pieces, hazelnut pieces, walnut pieces, almond pieces], rapeseed oil, seeds (7%) [sunflower, pumpkin], desiccated coconut, fructose, black treacle. Toasted wholegrain oat, nut and seed granola.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Belvita Petit Déjeuner Chocolat",
+    "ingredients": "grains of 56,6% [wholegrain cereals (up 38,5% (wheat flour full of 19,4%, flakes d' oats is 8,5%, whole-wheat flour d' barley of 6,2%, whole meal flour of rye is 3,4%, spelt wholemeal flour ( wheat), 1%), wheat flour, 18,1%, sugar, chocolate chips, or 12,3% [sugar, cocoa mass, vegetable oils (palm, shea in varying proportions), dextrose, cocoa butter,        emulsifier (lecithins from soya ), rapeseed oil , lean cocoa powder 3%, wheat starch , baking powder (carbonate amonium, diphosphates carbonates of sodium), minerals (calcium carbonate, magnesium carbonate, elemental iron), emulsifiers (e492, lecithins, soy, e472e), salt, skimmed milk powder, flavourings,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Badoit 1 L PET",
+    "ingredients": "natural mineral water with added carbon dioxide gas",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Primevère Tartine & Cuisson",
+    "ingredients": "vegetable oils and fats non-hydrogenated 62% (rapeseed, palm kernel, palm), water, emulsifiers : lecithins, sunflower, salt, natural flavourings, concentrated lemon juice, antioxidant : rosemary extract, colours : annatto, curcumin, vitamin b1",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Pesto alla Genovese",
+    "ingredients": "44,5% sunflower oil, 30% basil, cashews, grana padano cheese 4,5% pdo (egg lysozyme), whey powder, salt, pecorino romano pdo cheese 1,2%, sugar, extra virgin olive oil 1% , basil extract, natural flavors (milk), garlic, powdered in the fridge",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Red Bull",
+    "ingredients": "water, sucrose, glucose, acidulant (citric acid), carbon dioxide, taurine 0,4%, acidity correctors (sodium carbonates, magnesium carbonates), caffeine 0,03%, vitamins (niacin, pantothenic acid, b6, b12), aromas, colorants (natural caramel, riboflavins),",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Proper Corn Sweet & Salty",
+    "ingredients": "Wholegrain corn (63%), rapeseed oil, demerara sugar, glazing agent (isomalt), sea salt. Watch out: May contain the occasional un-popped kernel. This pack contains approximately 3 servings. Typical Nutrition Per 100g Per 28g Energy 1944kJ",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Wholemeal Bread",
+    "ingredients": "Wholemeal Wheat Flour, Water, Yeast, Salt, Vegetable Oil (Rapeseed, Sustainable Palm), Wheat Gluten, Emulsifiers: E471, E481, E472e; Soya Flour, Preservative: Calcium Propionate; Flour Treatment Agent: Ascorbic Acid (Vitamin C).",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Guacamole",
+    "ingredients": "avocado (95%), salt, dehydrated onion, jalapeño, sugar, antioxidants (ascorbic acid, sodium ascorbate, sodium citrate), acidity corrector (citric acid), preservative (potassium sorbate), garlic aroma, dehydrated coriander,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Edelbitter Mild 90%",
+    "ingredients": "cocoa mass, cocoa butter, low-fat cocoa powder, sugar, emulsifier: lecithins (soy), vanilla extract",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Véritable Petit Beurre Pocket",
+    "ingredients": "wheat flour 72 % -  sugar - butter 13,6 % - skimmed milk powder 1,3 % (the equivalent skim milk 13 %) - salt - baking powder : carbonate acid, ammonium carbonate acid of sodium - corrector of acidity : citric acid - aroma,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Mature Cheddar",
+    "ingredients": "cheddar. contains milk.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Squeezy Honey",
+    "ingredients": "Honey",
+    "nova_group": 2
+  },
+  {
+    "product_name": "Chips de lentilles saveur fines herbes",
+    "ingredients": "lentil flour (38%), corn flour, rice flour, sunflower oil, corn starch, potato starch, maltodextrins, salt, sugar, onion, natural flavor, garlic, dill, chives, green pepper, parsley, acidity regulators: lactic acid and citric acid,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Vitalite Dairy Free Spread",
+    "ingredients": "vegetable oils (sunflower (21%), rapeseed, palm), water, salt, emulsifiers (e471), sunflower lecithin, preservative (potassium sorbate), acid (lactic acid), vitamins (niacin, b6, b2, folic acid, b12), flavourings, colours (annatto, curcumin)",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Flora Natural Ingredients Lighter",
+    "ingredients": "Water, vegetable oils (rapeseed, sunflower, linseed), coconut fat, salt 1.2%, emulsifier (mono-and diglycerides of fatty acids), vinegar, natural flavourings, vitamin A.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Chocolat noir Equateur Bio",
+    "ingredients": "cocoa mass* ecuador, cocoa butter*, sugar*, vanilla extract*, cocoa: 85% minimum, from organic farming,",
+    "nova_group": 2
+  },
+  {
+    "product_name": "Nutella pâte à tartiner aux noisettes et au cacao",
+    "ingredients": "sugar, palm oil, noisettes 13%, milk skimmed powder 8,7%, lean cocoa\r\n7,4%, emulsifiers: lecithins [ soja ] vanillin",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Greek 0%",
+    "ingredients": "Milk",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Biscuit complet au germe de blé",
+    "ingredients": "whole wheat flour 44.4%, wheat flour, red cane sugar, rapeseed oil, wheat germ 5.6%, oat fiber, dehydrated rye sourdough, natural flavors (barley malt extract), magnesium, emulsifier: rapeseed lecithins, sea salt, antioxidant: natural extract rich in tocopherols, milk protein, wheat starch, baking powder: ammonium carbonates,  vitamins d, b6, b1, b9, e (lactose, milk protein), made in a workshop that uses nuts, lupine, sesame and soy,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Milka galette choco",
+    "ingredients": "WHEAT flour 42%, sugar, palm oil, Alpine MILK chocolate 6% [sugar, cocoa butter, skimmed MILK powder, cocoa mass, whey powder (from MILK), MILK fat, emulsifier (SOYA lecithins), flavouring], fat reduced cocoa powder 3,2 %, whey powder (from MILK), glucose syrup, salt, whole MILK powder, raising agents (ammonium carbonates, sodium carbonates), flavouring (contains MILK), emulsifiers (SOYA lecithins, sunflower lecithins)",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Chopped tomatoes in tomato juice",
+    "ingredients": "60% chopped tomatoes, 39,9% tomato juice, acidity regulator: citric acid",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Pesto Classic Basil",
+    "ingredients": "basil 46%, vegetable oil blend (sunflower seed oil, olive oil), cheeses  milk  (cheese, parmigiano reggiano pdo cheese, pecorino romano pdo cheese), olive oil,  cashew nuts , salt, glucose, potato, flavouring, pine nuts, acidity regulator: lactic acid, natural garlic flavouring, extra virgin olive oil, spices",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Slightly Salted Spreadable Butter",
+    "ingredients": "butter (64%) (milk), rapeseed oil, water, salt, lactic cultures (milk),",
+    "nova_group": 2
+  },
+  {
+    "product_name": "Multigrain Crunchy Rye Breads",
+    "ingredients": "rye (flour, bran), toasted seeds & grains (17%)†, salt.\r\n† buckwheat, brown linseed, kibbled soya, sesame seeds, kibbled rye.\r\nmade with 87g of rye flour per 100g of product,",
+    "nova_group": 3
+  },
+  {
+    "product_name": "La bûche Sainte-Maure (Poitou-Charentes",
+    "ingredients": "goat's milk (origin france), salt, ferments.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Tartines craquantes sarrasin",
+    "ingredients": "buckwheat flour for 69,6 g, rice flour*, red cane sugar, sea salt 0,48 g, \r\n\r\n* ingredients from organic farming \r\n\r\nmanufactured in a workshop using cereals containing gluten, milk and soy,",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Organic Porridge Oats",
+    "ingredients": "Organic oat flakes.",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Cocoa Orange Fruit & Nut Bars",
+    "ingredients": "Dates 40%, Cashews 40%, Raisins 14%, Cocoa 5%, Orange Oil, Natural Flavouring",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Crunchy Peanut Butter",
+    "ingredients": "Peanuts (99.6%), Sea Salt.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "White Sourdough",
+    "ingredients": "Fortified Wheat Flour (Wheat Flour, Calcium Carbonate, Iron, Niacin, Thiamin), Water, Rice Flour, Sea Salt, Rapeseed Oil, Extra Virgin Olive Oil (0.5%), Fermented Wheat Flour, Soya Flour, Flour Treatment Agent: Ascorbic Acid.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Basilico 400g eu",
+    "ingredients": "tomato pulp 71%, tomato concentrate 13,5%, onions, sunflower oil, basil 2%, sugar, salt, natural flavor,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Tomate frito",
+    "ingredients": "tomato, sunflower oil, sugar, modified corn starch, salt, onion, garlic, preservative (potassium sorbate),",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Miel crémeux français & responsable",
+    "ingredients": "by buying this honey, you contribute to the french pidvda, responsabe fn buying this honey, you contributej to the takingana of biodiversity and guaranteey a jute vamuid qur beekeepers who fix eud-mehesla phia be of leir honey, french honey preservation of biodiversity jute fr honey of flowers of france, to be kept protected from heat and moisture, to be consumed preferably before the / lot number: see on the capsule, lidl france s, n, c, - cs 30032 fr-67039 strasbourg cedex 2 500g net weight:",
+    "nova_group": 2
+  },
+  {
+    "product_name": "Alpro Haferdrink, Ungesüßt 1 L, FRESH",
+    "ingredients": "oat base (97,1%) (water, oat (8,3%]), chicory root fibre, sunflower oil, calcium (calcium carbonate), sea salt, stabiliser (gellan gum), vitamins b2, b12, d2, for allergens, including cereals containing gluten, see ingredients in bold, free from dairy, naturally lactose free,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "weetabix",
+    "ingredients": "wholegrain _wheat_ (95%), malted _barley_ extract, sugar, salt, niacin, iron, riboflavin (b2), thiamin (bi), folic acid",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Crumpets",
+    "ingredients": "Wheat Flour [with Calcium, Iron, Niacin (B3) and Thiamin (B1)], Water, Yeast, Raising Agents: E450, E500, E501; Salt, Sugar, Preservative: Calcium Propionate.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "COCA COLA PET 1.25L CT",
+    "ingredients": "carbonated water, sugar, coloring: e150d, acidifier, phosphoric acid, natural flavourings including caffeine,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Excellence Noir à la Pointe de Fleur de Sel",
+    "ingredients": "sugar, cocoa paste, cocoa butter, concentrated dairy butter, emulsifier (soy lecithin), fleur de sel 0,3%, aroma (vanilla), \r\ncocoa: 47% minimum,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Pesto con Rucola",
+    "ingredients": "sunflower oil 38.5%, basil 20.7%, parsley 11.8%, glucose syrup, sheep cheese Pecorino Romano PDO (milk), cashew nuts, whey powder (milk), ricotta cheese (whey, milk), salt, arugula 1.5%, marjoram, sugar, buttermilk powder (milk), thyme, acidity corrector: citric acid, natural flavors (milk), garlic.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "BARISTA HAFER",
+    "ingredients": "oat base (95,6%) (water, oats (10%)), sunflower oil, chicory root fiber, pea protein, acidity regulator (potassium phosphates), sea salt, vitamins b2, d2,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Organic oat drink",
+    "ingredients": "water,  oats * 10%,  sea salt, * organic ingredient",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Tomato Ketchup",
+    "ingredients": "tomato, alcohol vinegar, sugar, salt, spice extracts, aromatic herb extracts (contains celery), spice,",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Toastie Thick Sliced Soft White Bread",
+    "ingredients": "_Wheat_ Flour [with Calcium, Iron, Niacin (B3) and Thiamin (B1)], Water, Yeast, Salt, Vegetable Oils (Rapeseed and Sustainable Palm), _Soya_ Flour, Preservative: Calcium Propionate; Emulsifiers: E472e, E481; Flour Treatment Agent: Ascorbic Acid (Vitamin C).",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Cream Crackers",
+    "ingredients": "Flour (_Wheat_ Flour, Calcium, Iron, Niacin, Thiamin), Vegetable Oil (Palm), Salt, Raising Agent (Sodium Bicarbonate), Yeast.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Pistaches de Californie",
+    "ingredients": "pistachios, salt 1.8%,\r\npossible traces of other nuts and peanuts,",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Garlic & Herbs Soft French Cheese",
+    "ingredients": "pasteurized milk and cream, lactic ferments, garlic and herbs 1,8%, salt, pepper, may contain traces of nuts, preservative (potassium sorbate)",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Original Philadelphia",
+    "ingredients": "Fullfat soft CHEESE, Salt, stabiliser (guar gum), acid (citric acid). Made with pasteurised milk.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Brioche Tranchée Recette Classique",
+    "ingredients": "wheat flour 54%, water, sugar 10.5%, fresh eggs 9.5%, glucose-fructose syrup, pastry butter, rapeseed oil, yeast, salt, egg yolk powder, rum, flavorings, plant extracts with coloring power (turmeric, paprika), wheat gluten, wheat fiber, aceola extract, may contain traces of soybeans, nuts and sesame seeds,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Dijon Originale",
+    "ingredients": "water, mustard seeds, spirit vinegar, salt, acid (citric acid), preservative (potassium  metabisulphite).",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Lait uht 1/2 écrémé",
+    "ingredients": "sterilized semi-skimmed milk u,h,t,",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Soyamilch",
+    "ingredients": "soya base (96.8%) (water, peeled soybeans/soybean/soybeans (8%)), sugar/sugar, acidity regulator/agents (potassium phosphates), calcium (calcium carbonate), flavouring, sea salt, stabiliser/stabiliser (gellan gum), vitamins (b2, b12, d2)",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Sweet & Salty Nut chocolat noir et mélange de noix, 5 barres de 30 g",
+    "ingredients": "roasted peanuts (17%), whole oats (12%), sugar, chicory root extract, glucose syrup, wheat flour, vegetable fat: palm, shea, maltodextrin, cocoa paste, almond pieces (4%), fructose, lean cocoa powder, rice flour, sunflower oil, lactose (milk), peanut butter, humectant: glycerol, salt, emulsifiers: sunflower and soy lecithin,  dextrose, natural flavors, wheat germ, cocoa butter, antioxidant, rich tocopherol extract, honey,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Smooth Peanut butter",
+    "ingredients": "roasted peanuts (96%), sustainable palm oil, sea salt.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Italian Original Breadsticks",
+    "ingredients": "_Wheat_ Flour, Olive Oil 7%, Yeast, _Barley_ Malt Extract, Salt.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Vanilla Ice Cream",
+    "ingredients": "Fresh cream (39.2%), condensed skimmed milk, sugar, water, egg yolk, vanilla extract.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Grand Arôme 32% de Cacao",
+    "ingredients": "sugar, lean cocoa (11% cocoa butter) powder, flavour,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Sirop d'agave",
+    "ingredients": "100% Sirop d'Agave biologique originaire du Mexique",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Krisprolls complets sans sucres ajoutés",
+    "ingredients": "whole wheat flour* (62%), wheat flour,quot,, vegetable oils (rapeseed oil*, totally hydrogenated rapeseed oil), barley malt, yeast, salt,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Paysan Breton - Le Fromage Fouetté Madame Loïk - Nature au Sel de Guérande",
+    "ingredients": "Fresh cheese, Guérande salt, Milk from Brittany and Pays de la Loire, Dairy ingredients from pasteurized milk, Possible traces of nuts.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Whole Grain Rye Bread",
+    "ingredients": "rye, whole grain rye flour, water, rye, water, salt, yeast,",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Nocciolata Bianca",
+    "ingredients": "hazelnut paste 30%, raw sugar, skimmed milk powder, sunflower oil, cocoa butter, emulsifier: soy lecithin, vanilla extract,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "White Sourdough Loaf",
+    "ingredients": "Wheat Flour (Wheat Flour, Calcium Carbonate, Iron, Niacin, Thiamin), Water, Rye Flour, Salt, Fermented Wheat Flour.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Sabra Houmous Extra",
+    "ingredients": "cooked chickpeas (49%) (water, chickpeas, acidity regulator (sodium carbonate)), rapeseed oil, sesame seed paste (13%), water, pine nuts (2%), olive oil (1,5%), salt, acid (citric acid), spices, preservative (potassium sorbate)",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Organic Beef Stock Cubes 8 Pack",
+    "ingredients": "Sea salt, potato starch, sustainable palm fat (palm oil), vegetables (onion, carrot, mushroom), sugar, beef natural flavour, caramelized sugar, yeast extract, beef powder (1.5%), beef fat (1.2%), herbs and spices (parsley*, black pepper, rosemary, garlic, turmeric, bay)",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Perrier",
+    "ingredients": "mineral water natural enhanced gas",
+    "nova_group": 1
+  },
+  {
+    "product_name": "original shredded wheat",
+    "ingredients": "whole grain  wheat  (100%)",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Organic Baked Beans",
+    "ingredients": "Organic Haricot Beans (53%), Organic Tomato Purée (21%), Water*, Organic Sugar, Organic Maize Starch, Salt*, Organic Onion Powder, Organic Rice Flour, Acidity Regulator (Citric Acid), Organic Paprika, Organic Chilli Powder, Organic Garlic Powder.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Protein packed lentil cakes",
+    "ingredients": "Lentil flour (85%), corn flour, buckwheat",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Pork Sausages",
+    "ingredients": "British Pork (97%), Seasoning (Salt, Spices, Gluten Free Rice Flour, Sugar, Preservative (Sodium SULPHITE), Antioxidant (Ascorbic Acid)). Filled into Beef Collagen Casings.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Cruesli Chocolat noir",
+    "ingredients": "full oats (37%), dark chocolate* (12%) (cocoa, sugar, natural vanilla flavour, emulsifiers (soy lecithin, polyglycerol polyricinoleate)),sunflower oil,sugar,complete wheat (9,6%),glucose syrup,oligofructose,rice flours and wheat (1,9%),dried coconut,molasses,salt,cinnamon,caramelized sugar,flavourings,antioxidant (tocopherol),*dark chocolate contains a minimum of 65% cocoa,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Granola LU",
+    "ingredients": "Farine de blé 34 %,  chocolat 33,4 % [sucre, pâte de cacao, graisses végétales (palme et karité en proportions variables), dextrose, beurre  de cacao, émulsifiant (lécithine de soja)], huile de palme, sucre, poudre à lever (carbonate acide d'ammonium, carbonate acide de sodium,  diphosphate disodique), sel, colorant  (bêta-carotène), arôme",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Cuites au four nature",
+    "ingredients": "potato flakes, starch, sunflower oil, sugar, emulsifier (sunflower lecithin),dextrose,salt,acidity regulator (citric acid),turmeric extract E2",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Dark Chocolate",
+    "ingredients": "sugar, cocoa mass, cocoa butter, emulsifier (sunflower lecithins), vanilla extract",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Irish Organic Jumbo Oats",
+    "ingredients": "100% Organic Wholegrain Rolled Oats",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Wholegrain Wheat Bixies",
+    "ingredients": "94% wholegrain  wheat ,  barley  malt extract, sugar, salt, niacin, iron, riboflavin, thiamin, folic acid",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Cheese Oatcakes",
+    "ingredients": "Wholegrain _Oats_ (71%), Cheese (15%) (_Milk_), Sustainable Palm Fruit Oil, Sea Salt, Raising Agent: Sodium Bicarbonate.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Lait sans lactose",
+    "ingredients": "whole milk lactose-free, vitamins: a, d,",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Raw kimchi",
+    "ingredients": "Chinese Leaf Cabbage, Carrots, Spring Onion, Sea Salt, Chilli Powder, Ginger, Garlic.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Poms 2",
+    "ingredients": "apple bengha drink , contains sugars and sweeteners, ingredients: carbonated water, sugar, apple juice, acidified: e330, flavor, colored: 150dp muar container:e202,e211: sweeteners: e955, e950packed by (u) see the rum on the bottle and the corresponding packed company address shown below, under the license of the company kakla, the owner of the registered trademark boms 2017 ©,  is kept in the extension of the date of production: (p), the share number and preferably consumption before the end of:  (e) see top delivered by gas beverage company wsbs-llc, marakish road, kalam 12, p,o,box, 135 agadir,14 soft drinks company for south llc,eternal, eternal retail, region: aut,s/onssa nº: bg, 19,7,13, islyd 0 company designated atlas llc,m,industrial district, algiers road, oujda,45,01,13 ,bga:, aut,s/onssa n°: bg, 7,7,14,(s lalyljliglyial moyofi, technopol mohammed v airport m,  r nawaser aldar a food blame per 250 ml l: sugar fat salt co, apma fatty acids sh ref 43 mg 24g 07",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Belvita Brut & 5 céréales complètes",
+    "ingredients": "cereals 69,5 % [wholegrain cereals to 42,4 % (flakes of rye, with 17,5 %, oat flakes of 15,3 %, oatmeal or 6,7 %, spelt wholemeal flour (wheat) 1 %, whole meal flour of barley, 1 %, whole meal flour of wheat 0,9 %), wheat flour 27,1 per cent ], sugar, rapeseed oil, cane sugar, baking powder (carbonate acid sodium carbonate acid, ammonium diphosphate disodium), minerals (calcium carbonate,  magnesium carbonates, elemental iron), salt, invert sugar syrup, barley malt syrup, emulsifier (soya lecithin), skimmed milk powder,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Cacao",
+    "ingredients": "sugar, vegetable fats (palm, shea, sal), glucose-fructose syrup, humectant: glycerol, milk powder rehydrated 7%, wheat flour 6,5%, skimmed milk powder 5%, dextrose, lean cocoa 3%, cocoa 3%, egg 2,5%, lactoserum powder, concentrated pear juice, wheat starch, milk powder 0,5%, emulsifiers (lecithins [soy], mono and diglycerides of fatty acids), baking powders (ammonium carbonate,  sodium acid carbonate), concentrated lemon juice,   flavourings, cocoa butter, salt, cocoa paste, concentrated butter",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Smooth Peanut Butter",
+    "ingredients": "Roasted Peanuts (100%).",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Beurre doux gastronomique",
+    "ingredients": "butter (cream, original eu)",
+    "nova_group": 2
+  },
+  {
+    "product_name": "Chocolate",
+    "ingredients": "_Milk_ Chocolate 40% (Sugar, Whole _Milk_ Powder, Cocoa Butter, Cocoa Mass, Emulsifier: Lecithins (_Soy_), Flavouring: Vanillin), Sugar, Skim _Milk_ Powder, Vegatable Oil (_Palm_*), Anhydrous Milkfat (_Milk_), Emulsifier (Lecithins) (_Soy_), Flavouring (Vanillin).",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Goûter aux raisins",
+    "ingredients": "wheat flour 59.5%, brown cane sugar, rapeseed oil, raisins 10%, soya flour, grape paste 3.3%, chicory fibre: fructooligosaccharides, baking powders (potassium carbonates, ammonium carbonates), milk proteins,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Arriba Chocolat noir",
+    "ingredients": "cocoa mass, lean cocoa powder, cocoa butter, sugar,",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Kiri-Käse",
+    "ingredients": "pasteurized fresh milk 53% (origin: france), cream 32% (origin: france), water, milk proteins, milk mineral concentrate, lactic ferments, salt,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Sauce soja",
+    "ingredients": "water, soybeans , wheat , salt",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Avoine - Boisson biologique",
+    "ingredients": "water, oats* 11%, cold-pressed sunflower oil*, sea salt, *organic ingredients,",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Pringles sour cream",
+    "ingredients": "dried potato, vegetable oils (sunflower, corn), wheat flour , seasoning sour cream and onion sunflower oil totally powder, sour cream powder ( milk ), dextrose, flavourings, sugar, whey, lactose ( milk ), milk protein , potato starch, acidity regulators (malic acid)], yeast extract, emulsifier (e471), maltodextrin, salt,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Moelleux goût choco-noisette",
+    "ingredients": "cereals 40,7 % (wheat flour 21,9 %, whole grains 16,4 % (crushed whole buckwheat 12,8 %, whole wheat flour 0,9 %, whole barley flour 0,9 %, whole spelt flour ( wheat ) 0,9 %, oatmeal 0,9 %), rice flour 2,3 %, malted wheat flour 0,1 %), sugar, rapeseed oil, modified starch, inulin, isomaltulose , humectant (glycerol), corn starch, lean cocoa powder 2,4 %,  palm oil, emulsifier (soy lecithin), bulking agent (maltitol),  salt, baking powder (sodium acid carbonate), minerals (magnesium oxide, elemental iron), wheat gluten, dextrose, flavors, vitamins (vitamin b6, b9))",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Huile d'olive vierge extra Bio Classico",
+    "ingredients": "higher grade olive oil obtained directly from olives and only through mechanical processes,",
+    "nova_group": 2
+  },
+  {
+    "product_name": "Toblerone",
+    "ingredients": "sugar, whole milk powder, cocoa butter, cocoa mass, honey (3%), milk fat, almonds (1,6%), emulsifier (soya lecithin), egg white, flavouring, cocoa solids 28% minimum, milk solids 14% minimum,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Crunchy peanut butter",
+    "ingredients": "Peanuts 99.5%, Sea Salt.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Oat so Simple",
+    "ingredients": "Wholegrain rolled oats",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Hand Finished White Sourdough",
+    "ingredients": "Wheat Flour (Wheat Flour, Calcium carbonate, Niacin, Iron, Thiamin), Water, Rapeseed Oil, Rice Flour, Rye Flour, Fermented Wheat Flour, Salt.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Organic Milk Chocolate",
+    "ingredients": "cane sugar #, whole milk powder #, cocoa mass #, cocoa butter #, emulsifier (soya lecithins #), vanilla extract #, # ,certified organic, may contain nuts, organic milk chocolate: minimum cocoa solids 37 %, minimum milk solids 24 %,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Tartines de Pain Blé Complet",
+    "ingredients": "WHEAT flour - Wholemeal WHEAT flour 17% - WHEAT bran - Sunflower oil - WHEAT GLUTEN - Sugar - Salt - Baker's yeast - Flour treatment agent: ascorbic acid. -",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Kiri® Crème 12 portions",
+    "ingredients": "pasteurized fresh milk 53% (origin: france), cream 32% (origin: france), water, milk proteins, milk mineral concentrate, lactic ferments, salt,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Fage",
+    "ingredients": "Pasteurised skimmed _milk_ , live active yoghurt cultures (L. Bulgarians, S. Thermophilus, L. Acidophilus, Bifidus, L. Casei)",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Noir Extra",
+    "ingredients": "coconut 48%, sugar, cocoa paste, cocoa butter, lean cocoa powder, emulsifier (soy lecithin), flavouring, skimmed milk powder, cocoa: 47% minimum, may contain wheat, barley and nuts",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Greek Style Flatbread",
+    "ingredients": "Wheat Flour (_Wheat_ Flour, Calcium Carbonate, Niacin, Iron, Thiamin), Water, Rapeseed Oil, _Wheat_ Gluten, _Wheat_ Fibre, Spirit Vinegar, Yeast, Preservatives (Potassium Sorbate, Calcium Propionate), Raising Agents (Disodium Diphosphate, Sodium Hydrogen Carbonate, Calcium Phosphate), Salt, Stabiliser (Sodium Carboxymethyl Cellulose), Acidity Regulator (Citric Acid), _Wheat_ Starch, _Wheat_ Flour",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Pain AMS complet",
+    "ingredients": "whole wheat flour 38%, water, blé flour, rapeseed oil, sugar, aroma (contains alcohol), salt, blé gluten, malted seigle flour, vinegar, yeast, aceral extract, may contain traces of oeuf, soja, lait, fruits a coque, sesame graines,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Le cookie Chocolat Noisette",
+    "ingredients": "red cane sugar 20%, wheat flour, dark chocolate chips 17,5% (cane sugar, cocoa paste, cocoa butter), whole wheat flour 15,5%, rapeseed oil, hazelnuts 7,5%, acacia fibre, wheat starch, skim milk powder, whole egg powder, baking powder: ammonium carbonates, emulsifier: lecithins (soy), sea salt, sea salt,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Corn Flakes",
+    "ingredients": "Maize, Sugar, Barley Malt Extract, Salt. Allergy Advice",
+    "nova_group": 3
+  },
+  {
+    "product_name": "All-Bran Original",
+    "ingredients": "Wheat bran (86%), sugar, barley malt extract, salt, niacin, iron, vitamin B6, riboflavin, thiamin, folic acid, vitamin D, vitamin B12. For allergens see ingredients highlighted in bold. May contain gluten from other cereals.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Easy Bake Yeast",
+    "ingredients": "water, mango juice from concentrate, passion fruit juice from concentrate, lime juice, natural flavourings including passion fruit and mango, stabiliser: pectin, citric acid, sweetener: steviol glycosides from stevia",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Organic Classic Canadian Maple Syrup",
+    "ingredients": "maple syrup",
+    "nova_group": 2
+  },
+  {
+    "product_name": "Krisprolls complets",
+    "ingredients": "whole wheat flour (58%) , wheat flour , sugar , vegetable oils (colza) , yeast , salt , malt orge , preservative-free without additives, without palm oil",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Tartine & Cuisson 100% végétal",
+    "ingredients": "non-hydrogenated vegetable oils and fats 62% (rapeseed,quot,, palm kernel*, palm*)(), water, emulsifiers: sunflower lecithins* salt, natural flavors, concentrated lemon juice*, antioxidant: rosemary extract*, dyes:curcumin*, annatto, vitamin b1, ,quot,ingredients of vegetable origin,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Oat Drink Whole",
+    "ingredients": "oat base (water, oats 10%), rapeseed oil, acidity regulator, (dipotassium phosphate), calcium carbonate, calcium phosphates, iodised salt, vitamins (d2, riboflavin and b12),",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Tomato ketchup",
+    "ingredients": "Tomatoes, spirit vinegar, sugar, salt, spice and herb extracts (contain _celery_), sweetener (steviol glycosides), spice.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Galettes St Michel au beurre 4X5 - 130g",
+    "ingredients": "wheat flour, sugar, butter (18%), eggs, natural flavour, salt, baking powders (ammonium and sodium carbonates, citric acid), skimmed milk powder",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Krisprolls",
+    "ingredients": "wheat flour* (90%), sugar, vegetable oils (rapeseed oil*, fully hydrogenated rapeseed oil), barley malt, yeast, salt,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Baked Beans In Tomato Sauce",
+    "ingredients": "Haricot Beans (49%), Water, Tomato Purée (20%), Sugar, Modified Maize Starch, Salt, Onion Powder, Colour (Paprika Extract), Maltodextrin, Spice Extracts.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Bran Flakes Malty Crunch",
+    "ingredients": "Wholegrain _Wheat_ (69%), _Wheat_ Bran (20%), Sugar, _Barley_ Malt Extract, Salt, Iron, Vitamin E, Niacin, Pantothenic Acid, Vitamin B12, Vitamin D. Thiamin, Folic Acid, Riboflavin, Vitamin B6.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "AMORA Ketchup Flacon Souple 550g",
+    "ingredients": "tomatoes (151 g tomatoes per 100 g ketchup), sugar, spirit vinegar, salt, natural flavours, spices",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Tortillas de trigo integrales",
+    "ingredients": "and wheat flour (59%), water, sunflower oil high oleic acid (3%), estabilizae (e422), emulsifier (e471), salt, corrector of acidity (e296, e330), dextrose, preservatives (e202, e282), gasificante (es00ii), thickener (e415), agent flour treatment (e920),",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Fruity Black Currants",
+    "ingredients": "Water, Cane Sugar, Fruit Juices from Concentrate (Blackcurrant 18.5%, Apple 14.4%, Lemon 0.4%), Citric Acid",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Goûter aux écorces confites",
+    "ingredients": "farine de blé 62,6%, sucre de canne roux, huile de colza, farine de soja, écorces d'orange confites 5,3% (écorces d'orange, sirop de glucose-fructose, sucre, acidifiant : acide citrique), écorces de citron confites 5,3% (écorces de citron, sirop de glucose-fructose, sucre, acidifiant : acide citrique), fibres de chicorée : fructooligosaccharides, protéines de lait, arôme naturel de mandarine, poudre à lever: carbonates d'ammonium. fabriqué dans un atelier qui utilise des fruits à coque, du lupin, de l'oeuf et du sésame.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "salsa di soia a tasso ridotto di sale",
+    "ingredients": "water, soyabeans, wheat, salt,  spirit vinegar, Ethyl alcohol, sugar",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Simply Delicious Muesli",
+    "ingredients": "Wholegrain oat flakes, wholegrain wheat flakes, dried fruit (20%) [raisins, sultanas, chopped dates (4%)], barley flakes, wholegrain toasted wheat flakes, sunflower seeds (4.5%), nuts (2%) [chopped brazil nuts (1%), roasted whole hazelnuts].",
+    "nova_group": 1
+  },
+  {
+    "product_name": "LURPAK® Spreadable Slightly Salted",
+    "ingredients": "Butter 64% (milk), rapeseed oil, water, lactic culture (milk), salt",
+    "nova_group": 2
+  },
+  {
+    "product_name": "Weisse Bohnen an Tomatensauce / Haricots blancs à la sauce tomate",
+    "ingredients": "baked beans in tomato sauce ingredients 51% haricot beans, 34% tomato pure, water, sugar, modified maize starch, salt, spirit vinegar, onion powder, paprika powder, flavourings, paprika extract, nutrition nutrition information per half can 210g** per 100g** %r1* typical values 714kj/",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Pain de mie grandes tranches Toastiligne céréales & graines 500g",
+    "ingredients": "wheat flour* 51%, water, wheat gluten, yeast, brown flaxseed 2,1%, wheat fibre, yellow flaxseed 1,9%, millet seeds 1,9%, shelled sunflower seeds 1,2%, salt, roasted malted wheat flour 0,7%, vinegar, buckwheat seeds 0,6%, emulsifier: mono - and fatty acid diglycerides (rapeseed), grey poppy seeds 0,4%, preservative:  calcium propionate, psyllium, acerola extract,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Milka Tablette Noisette",
+    "ingredients": "Zucker, HASELNÜSSE (20%), Kakaobutter, Kakaomasse, MAGERMILCHPULVER, Süssmolkenpulver (aus MILCH), BUTTERREINFETT, Emulgator (SOJALECITHINE), HASELNUSSMASSE, Aroma.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Шоколад с 6% парченца малини",
+    "ingredients": "Cocoa Mass, Sugar, Cocoa Butter, Glucose-Fructose Syrup, Rice Flour, 0.5% Concentrated Raspberry Purée, Emulsifier: Soya Lecithins; Palm Fat, Natural Flavouring, Rice Starch, Thickener: Pectins; Acid: Citric Acid; Vanilla Extract, Black Carrot Concentrate. Dark Chocolate contains: Cocoa Solids 70% Minimum.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Simply Fruity muesli",
+    "ingredients": "Dried fruit [sweetened dried papaya (9%) (papaya, sugar, acidity regulator (citric acid), preservative (sulphur dioxide)), sultanas (9%), raisins (7%), sweetened dried pineapple (3.5%) (pineapple, sugar, acidity regulator (citric acid), preservative (sulphur dioxide))], barley flakes, wholegrain wheat flakes, wholegrain oat flakes, wholegrain toasted and malted wheat flakes (wheat, barley malt extract).",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Bran Flakes",
+    "ingredients": "Wholewheat (59%), wheat bran (18%), wholewheat flour, sugar, barley malt extract, glucose syrup, salt, natural flavouring, niacin, iron, vitamin B6, riboflavin, thiamin, folic acid, vitamin D, vitamin B12",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Biscuits petit déjeuner moelleux aux pépites de chocolat",
+    "ingredients": "cereals 46.3% [wheat flour 26.9%, whole grains 17.6% (crushed wholegrain buckwheat 6.9%, oatmeal 6.9%, wholemeal barley flour 1%, wholemeal spelt flour (wheat) 1%, oat flakes 1%, wholemeal wheat flour 0.8%), rice flour 1.7%, malted wheat flour 0.1%], rapeseed oil, chocolate chips 9% [sugar, cocoa mass, emulsifier (soy lecithins)],  sugar, modified starch, humectant (glycerol), chicory root fibre, isomaltulose, bulking agent (maltitols), minerals (calcium carbonate, magnesium carbonate, elemental iron), emulsifiers (soy lecithins, e472b, e475), raising agents (potassium carbonates, sodium carbonates), glucose syrup, flavourings, salt, skimmed milk powder, wheat gluten, dextrose, starch,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Les Galettes Boulgour & Quinoa - Tomate & Paprika",
+    "ingredients": "whole wheat bulgur* 45,5%, quinoa* 11,9%, vegetable oils (oleic sunflower and sunflower), red peppers, onions, whole wheat flakes 5%, whole oatmeal 4,9%, tomato concentrate 3,3%, rice flour, corn, garlic, chili spices, sea salt, wheat gluten, beet powder, lean cocoa powder,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "NESCAFÉ SPECIAL FILTRE L'Original Flacon de 200g",
+    "ingredients": "soluble coffee,",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Fitness Nature Céréales complètes",
+    "ingredients": "complete ble 50,9%, rice 37,3%, sugar, whole oat flakes 7,1%, invert sugar syrup, malt extract from ingle, calcium carbonate, salt, glucose syrup, molasses, emulsifier: mono and diglycerides of fatty acids, antioxidant: extract rich in tocopherols, iron, vitamins b3, b5, b6, b2 and b9, may contain milk, peanuts and nuts,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Crunchy Organic Peanut Butter",
+    "ingredients": "roasted organic _peanuts_  (95%), organic sustainable palm oil, sea salt.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Ferrero Rocher",
+    "ingredients": "milk chocolate (sugar, cocoa butter, skimmed milk powder, butter consented, emulsifier: lecithin [soy], vanillin), hazelnuts, sugar, palm oil, wheat flour, whey powder, lean cocoa, emulsifiers: lecithins [soy],baking powder: sodium acid carbonate, salt, vanillin,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Barista edition oat drink",
+    "ingredients": "water, oats 10%, rapeseed oil, acidity regulator (dipotassium phosphate), minerals (calcium carbonate, potassium iodide), salt, vitamins (d2, riboflavin, b12),",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Very Low Salt Organic Vegetable 6 Stock Cubes",
+    "ingredients": "Potato starch*, palm fat*, vegetables* [24%] (onion*, carrot*, leek*, celery*), glucose syrup*, yeast extract, herbs* and spices* (garlic*, lovage*, nutmeg*, oregano*, rosemary*, thyme*, parsley*, turmeric*), sea salt, lovage natural flavour. *Organic ingredient.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Capri choco",
+    "ingredients": "Sugar, Hydrogenated vegetable fats (Palm), Soft wheat flour, cocoa powder (10%), Hazelnut paste, Cocoa mass, Milk permeate powder, Dextrose, Raising powders: (Sodium bicarbonate, sodium acid pyrophosphate), Native corn starch, vegetable emulsifier (soya lecithin), Salt. Contains wheat (cereals containing gluten), soya, milk, and hazelnut. May contain: Eggs & Peanuts.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Excellence Noir Délicat Doux 85% Cacao",
+    "ingredients": "cocoa paste, cocoa butter, lean cocoa, cane sugar, vanilla,",
+    "nova_group": 3
+  },
+  {
+    "product_name": "HIPRO Saveur Vanille",
+    "ingredients": "skimmed milk (91,7%), oligo-fructose, thickeners (processed corn starch (e1422), carrageenans (e407)), carrot concentrate, natural vanilla flavor, bourbon vanilla powder (0,03%), lemon juice concentrate, natural flavor, sweeteners (acesulfame-k (e950), sucralose (e955)), acidity regulator (sodium citrate (e331)), lactic ferments (milk), milk: origin france",
+    "nova_group": 4
+  },
+  {
+    "product_name": "NOIR DEGUSTATION 70% CARAMEL",
+    "ingredients": "Cocoa Mass, Sugar, Cocoa Butter, Butter (Milk), Glucose Syrup, Emulsifier: Soya Lecithins; Salt, Natural Flavouring, Vanilla Extract. Dark Chocolate contains: Cocoa Solids 70% Minimum.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "La Madeleine Pur beurre",
+    "ingredients": "Butter, fresh eggs, soft wheat flour, sugar, inverted sugar syrup, powdered almonds, natural vanilla flavor (contains alcohol), natural flavor, raising agents (sodium carbonates and diphosphates), traces of other nuts and soy.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Frischkäse Original Philadelphia",
+    "ingredients": "cream cheese, whey products (from milk), table salt, thickeners (locust bean gum), acidifiers (citric acid)",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Pétillante saveur Citron",
+    "ingredients": "natural carbonated mineral water, natural flavour",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Soft White Medium Bread",
+    "ingredients": "_Wheat_ Flour (with added Calcium, Iron, Niacin, Thiamin), Water, Yeast, _Soya_ Flour, Salt, Preservative (E282), Emulsifiers (E472e, E471, E481), Flour Treatment Agent (Ascorbic Acid).",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Sidi Harazem",
+    "ingredients": "Calcium, Magnesium, Potassium, Sulfate, Nitrate, Chlorures, Sodium, Bicarbonate",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Nouilles instantanées goût poulet",
+    "ingredients": "Noodles (Wheat flour, edible vegetable oil (palm), salt, acidity regulators (potassium carbonate, sodium carbonate, sodium polyphosphate), thickener (guar gum), colouring (riboflavin), antioxidant (TBHQ)), Seasoning Powder (Salt, monosodium glutamate sugar, artificial chicken flavour powder, soy sauce powder, white pepper, garlic powder, ginger. Chili powder)",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Eau de source naturelle La Source",
+    "ingredients": "Calcium, Magnesium, Nitrates, Sodium, Potassium, Bicarbonates",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Oreo Original",
+    "ingredients": "wheat flour, sugar, palm oil, rapeseed oil, wheat starch, low-fat cocoa 4,7%, glucose-fructose syrup, baking powder/leavening agents, (ammonium carbonates, potassium carbonates, sodium carbonates), salt, emulsifiers, (soy lecithins), acidity regulators (sodium hydroxide), flavourings,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Bjorg amande",
+    "ingredients": "almond milk* (water, almonds* 2,8%), red cane sugar* 3,8%, rice starch*, seaweed lithothamnium calcareum 0,4%, sea salt,\r\n\r\n*organic ingredients",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Lait de coco",
+    "ingredients": "fresh coconut extract (64%), water, thickeners (xanthan gum, guar gum and carrageenan)",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Blanc de Poulet",
+    "ingredients": "chicken fillet 94%, broth (water, chicken bones, shallot, garlic, spices, herbs, celery, onion, leek, carrot), salt, concentrated carrot and celery juice, dextrose, ferments, natural flavour, antioxydant: sodium ascorbate, colour: ordinary caramel,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Blueberry Muffin",
+    "ingredients": "dates 58%, cashews 15%, raisins 15%, almonds 10%, blueberries 2%, natural flavouring",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Protein Bagels",
+    "ingredients": "Wheat Flour [with Calcium, Iron, Niacin (B3) and Thiamin (B1)], Water, Pulse Blend (11%) (Navy Bean Flour, Chickpea Flour, Pea Protein, Pea Fibre), Seed Mix (4.5%) (Sesame Seed, Sunflower Seed, Brown Linseed, Millet Seed, Poppy Seed), Wheat Gluten, Yeast, Malted Wheat Flour, Malted Barley Flour, Salt, Emulsífiers: E472e, E481; Preservative: Calcium Propionate, Gelling Agent: E466; Maíze, Soya Flour, Rice Flour, Acidity Regulator: Citric Acid; Flour Treatment Agents: Ascorbic Acid (Vitamin C), E920",
+    "nova_group": 4
+  },
+  {
+    "product_name": "mayonnaise de Dijon",
+    "ingredients": "vegetable oils (sunflower, rapeseed), white wine vinegar, water, dijon mustard and 5,5 % (water, mustard seeds, spirit vinegar, salt), egg yolk from hens raised outdoors, or 5,1%, salt, sugar, dextrin, thickener : xanthan gum, aroma, colourings : lutein and paprika extract,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Benco Original",
+    "ingredients": "sugar, highly defatted cocoo 21.4%, salt, flavouring, vitamin b1",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Panzani - spf - sauce pesto vert 200g",
+    "ingredients": "fresh basil (37%), sunflower oil (26%), water, italian cheeses (pecorino romani, grana padano (contains or) 2,9%), glucose syrup, potato flakes, salt, extra virgin olive oil (2%), cashew nut flour, pine seeds (0,5%), acidifying srome l lactic acid, antioxidant, ascorbic acid,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "6 Wholemeal Pittas",
+    "ingredients": "Wholemeal Wheat Flour, Water, Yeast, Spirit vinegar, Salt, Preservative (Calcium Propionate), Wheat Starch",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Kefir - Pur",
+    "ingredients": "fat arms kefir mild, 1.5% fat, enthält milch,",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Muesli Croustillant Noix de pécan & noix du Brésil",
+    "ingredients": "whole grain oats (60%), glucose syrup, sugar, oligofructose, wheat petals (4%) (wheat flour and bran, sugar, sugar syrup, barley malt extract, salt), barley flakes (3%) [barley, sugar, salt, barley malt extract, emulsifier (mono - and diglycerides of fatty acids)], molasses, pumpkin seed (2.4%), brazil nuts (2.3%), pecans (2.2%), sunflower oil,  flavourings, antioxidant (tocopherol), may contain traces of milk,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Skyr nature 0%",
+    "ingredients": "Skimmed milk, lactic ferments (milk).",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Pringles",
+    "ingredients": "dehydrated potatoes, vegetable oils (sunflower, palm, corn) in varying proportions, wheat flour, corn flour, rice flour, sour cream & onion seasoning (onion powder, wheat starch maltodextrin, flavour enhancers (monosodium glutamate, disodium guanylate, disodium inosinate), dextrose, sunflower oil, salt, flavourings {milk}, sugar, sour cream powder {milk} malic acid, modified maize starch, sweet whey powder {milk), glucose syrup, acids {citric acid, lactic acid, malic acid), milk proteins), maltodextrin, emulsifier (e471), salt, colour (annatto norbixin). may contain soy.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Pistacchi",
+    "ingredients": "pistachios",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Crunchy Oats and Dark chocolate, 2 Barres de 21 g",
+    "ingredients": "whole grain oat flakes (56%), sugar, refined sunflower oil, chocolate chips (7%) (cocoa paste, sugar, emulsifier (soy lecithin), natural vanilla aroma, degreased cocoa powder, honey, salt, cane molasses, emulsifier (sunflower lecithin), gasifier (sodium acid carbonate), natural aroma,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Granola",
+    "ingredients": "Wholegrain OAT Flakes (81%), Sugar, Vegetable Oil (rapeseed and sunflower in varying proportions), Honey (1%), Sunflower Seeds, Natural Flavouring.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Beurre planta",
+    "ingredients": "vegetable oils (rapeseed, coconut, sunflower, in varying proportions), water, emulsifiers (lecithin, mono and diglycerides of fatty acids), salt (0,3%), acidifier (citric acid), natural flavouring, vitamins a and d,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Tomato Passata",
+    "ingredients": "100% tomatoes.",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Apple & Raisin Oat Bars",
+    "ingredients": "Gluten Free Oats (44%), Rice Syrup, Coconut Oil, Raisins (8%), Coconut Sugar, Rapeseed Oil, Dried Apple Pieces (5%), Cinnamon (Cassia).",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Pelotazos futebolas",
+    "ingredients": "Corn Meal (73%), Rapeseed Oil, Cheese Flavour [Lactose (from milk), Whey Powder (from milk), Cheese Powder (from milk)], Flavourings (contains milk), Smoked Salt, Potassium Chloride, Salt, Flavour Enhancers (monosodium glutamate, disodium guanylate, disodium inosinate), Sugar, Salt, Colours (vegetables concentrate, paprika extract)",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Nutri+ avoine complet",
+    "ingredients": "oatmeal* 40%, wheat flour*, unrefined cane sugar*, rapeseed oil*, puffed rice beads* (rice flour*, salt), stabilizer: acacia gum*, honey, baking powders: ammonium carbonates, sodium carbonates, emulsifier: lecithin (sunflower), sea salt, antioxidant: rosemary extracts",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Succo di limone",
+    "ingredients": "lemon juice from concentrate, preservative (_potassium metabisulphite_)",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Iogurte Estilo Grego",
+    "ingredients": "milk, lactic ferments,",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Hot Chocolate Powder",
+    "ingredients": "Sugar, cocoa powder, acidity regulator (potassium carbonates), flavouring.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Greek style yoghurt",
+    "ingredients": "Milk",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Mission Deli White Wraps",
+    "ingredients": "Fortified WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron Niacin (B3), Thiamin (B1)), Water, Wholemeal WHEAT Flour, Rapeseed Oil, Humectant (Glycerol), Acidity Regulator (Malic Acid), Sugar, Emulsifiers (Mono - and Diglycerides of Fatty Acids), Raising Agent (Sodium Carbonates), Salt, Preservatives (Potassium Sorbate, Calcium Propionate), Flavouring.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Fusilli",
+    "ingredients": "Durum wheat semolina, water.",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Chicken Flavour",
+    "ingredients": "Noodles: Wheat flour, Palm oil (contains antioxidant 319) Tapioca Starch Soup (flavouring flavour enhancers: 627, 631 yeast exact), Salt Acidity regulators: 500, 452,451, Thickeners: \r\nCondiments garlic and of (contains antioxidant: 320), Salt, Vegetables 621, 627, 631, Sugar, v Spices 40g 296 Chicken flavouring",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Greek Style Natural Yogurt",
+    "ingredients": "Milk",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Malted Wheaties",
+    "ingredients": "wholegrain wheat (98%), sugar, inverted sugar syrup, barley malt extract, salt, iron, niacin, pantothenic acid, folic acid, thiamin, riboflavin, vitamin b6, vitamin b12,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Peter's Yard Original Sourdough Crackers",
+    "ingredients": "_Milk_, _rye_ flour, _wheat_ flour, sourdough 11.5% (_rye_ flour, water), _wholewheat_ flour, honey, salt, yeast.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Nuez natural pelada",
+    "ingredients": "nuts",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Oméga 3",
+    "ingredients": "vegetable oils and stearines 51% (rapeseed 30%, palm kernel, flax 5,4%, palm), water, emulsifier (soy lecithin), salt, flavors, color (beta-carotene), vitamin b1,\r\npossible traces of peanuts,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "6 Wholemeal Pittas",
+    "ingredients": "Wholemeal Wheat Flour, Water, Yeast, Spirit Vinegar Salt, Fortified Wheat Flour (Wheat Flour, Calcium Carbonate, Iron, Niacin, Thiamin), Preservative: Calcium Propionate; Wheat Starch.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Cuetara Digesta Light 200G Marie Cookies",
+    "ingredients": "ENRICHED FLOUR WITH VITAMINS AND MINERAL (WHEAT FLOUR, NIACIN, FERROUS SULFATE, THIAMINE HYDROCHLORIDE, RIBOFLAVIN, FOLIC ACDID, HIgh oleic SUNFLOWER OIL 17%, SWEETENER (MALTITOL* 15%), CHICORY ROOT FIBER, SALT, LEAVENING AGENTS (AMMONIUM BICARBONATE, SODIUM BICARBONATE), BARLEY MALT EXTRACT, ARTIFICIAL FLAVOURINGS (VANILLA, COCONUT), N IDENTICAL FLAVOURING (BUTTER), FLOUR TREATMENT AGENT (SODIUM METABISULPHITE). CONTAINS WHEAT, BARLEY, MILK AND SULPHITE. MAY CONTAIN TRACES OF EGG AND SOY. * Excess Consumption may have a laxative effect. Gallel con edulcorante, sin azúcar añadido. INGREDIENTES: HARINA ENRIQUECIDA CON VITAMINAS Y MINERAL (HARINA DE TRIGO, NIACINA, SULFATO FERROSO, TIAMINA CLORHIDRATO, RIBOFLAVINA, ÁCIDO FÓLIÍCO), ACEITE DE GIRASOL ALT 17%, EDULCORANTE (MALTITOL* 15%), FIBRA DE RAÍZ DE ACHICORIA, SAL, AGENTES LEUDANTES (BICARBONATO AMÓNICO, BICARBONATO SÓDICO), EXTRACTO DE MALTA DE CEBÁDA, AROMAS ÁRTIFICIALES (VAINILLA, COCO), AROMA IDÉNTICO (MANTEQUILLA), AGENTE DE TRATAMIENTO DE LA HARINA (METABISULFITO SÓDICO). CONTIENE TRIGO, CEBADA, LECHE Y SULFITO. PUEDE CONTENER TRAZAS DE HUEVO Y SOJA. Un consumo excesivo puede tener efectos سادة بدون سكر مضاف مع محليات ( ماريا) - المكونات دقيق مدعم بالفيتامينات والمعادن دقيق قمح ، نياسين ، سلفات الحديد ، هيدروكلوريد الثيامين ، رايبوفلافين ، حامض الفوليك) ، مادة محلية (شراب 21 ، زيت دوار الشمس عالي حامض الأوليك 17 ، الياف جذور الهندباء ، ملح ، مواد رافعة بيكربونات الصوديوم ، بيكربونات الأمونيوم) ، مستخلص مالت الشعير ، نكهات صناعية ( فانيليا . ، ، استخالف ، (تايلان * وز (هند) ، مادة معالجة للدقيق ( ميتابيسلفيت الصوديوم). يحتوي المنتج على القمح والشعير والسلفيت . قد يحتوي المنتج على آثار البيض والحليب والصويا. الاستهلاك المفرط قد تكون له آثار مدينة . Conduct of Sonic/Producto de Fessão d",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Special Flakes Classic",
+    "ingredients": "62% Shredded Wholegrain Wheat, Rice, Sugar, Barley Malt Extract, Salt.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Scott's Porage Oats Original 1000g",
+    "ingredients": "100% Rolled Oats",
+    "nova_group": 1
+  },
+  {
+    "product_name": "Pecan Nuts natural",
+    "ingredients": "pecans, may contain traces of other nuts and peanuts",
+    "nova_group": 1
+  },
+  {
+    "product_name": "No Artificial Additives 6 Pork Sausages",
+    "ingredients": "British or Irish Pork (90%), Water, Sea Salt, Flavouring, Rice Flour, Chickpea Flour, Ground Spices (Coriander, White Pepper, Nutmeg), Dried Onion, Antioxidant: Ascorbic Acid; Salt, Cornflour, Dextrose. Sausages filled into natural vegetable casings.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Ice Tea Pêche",
+    "ingredients": "water, sugar frictose, acidity regulators (citric acid, malic acid), extract of the black (1,4 g/), peach juice based on concentrate (0,1%), an acidity regulator, (trisodium citrate, flavourings, antioxidant (ascorbic acid) sweetener (steviol glycosides),",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Le Supérieur - à l'Etouffée - Conservation sans Nitrite",
+    "ingredients": "pork ham, broth (water, pork bones, onion concentrate, shallot, carrot concentrate, pork, garlic, spices, aromatic plants, celery, carrots, celery concentrate, leek, onion), salt, natural flavor (natural presence of polyphenols), corn dextrose, antioxidant: ascorbic acid,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Levure Chimique Alsacienne",
+    "ingredients": "sodium diphosphates, sodium carbonates, corn starch,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "St hubert omega 3 255 g doux",
+    "ingredients": "vegetable oils and stearins 51% (rapeseed 30%, palm kernel, flax 5.4%, palm), water, emulsifier (soy lecithin), salt, flavourings, colouring (beta-carotene), vitamin b1, possible traces of peanuts,",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Smoked Tofu",
+    "ingredients": "Tofu (Water, _Soya_ Beans (31%), Nigari), Sea Salt.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Rice Krispies",
+    "ingredients": "(EN) TOASTED RICE CEREAL FORTIFIED WITH VITAMINS AND IRON. INGREDIENTS: Rice, sugar, salt, barley malt extract, niacin, iron, vitamin B6, riboflavin, thiamin, folic acid, vitamin D, vitamin B12. For allergens see ingredients highlighted in bold. May contain gluten from other cereals.",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Low Sugar, Naturally Gut-Loving Granola",
+    "ingredients": "Wholegrain Oats (48%), Seeds (10%) (Sunflower, Pumpkin, Brown Linseed, Chia (Salvia Hispanica), Nuts (8%) (Walnuts, Almonds), Vegetable Fibres (Chickpea, Maize), Chicory Root Fibre, Extra Virgin Olive Oil, Puffed Sorghum, Dates, Coconut, Quinoa, Dried Carrot, Puffed Lentils, Natural Flavourings.",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Gingembre saveur citron 🍋",
+    "ingredients": "wheat flour 71.5%, cane sugar, oleic sunflower oil, wheat bran, baking powders (citric acid, sodium carbonates), lemon essential oil, ginger powder, sea salt, *ingredients from organic farming, made in a workshop that uses nuts, lupine, eggs, milk, sesame and soy,",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Ketchup 5 Ingrédients",
+    "ingredients": "Tomatoes (190 g of tomatoes per 100 g of ketchup), alcohol vinegar (12%), sugar (10%), salt (0,9%), spice extract (0,1%)",
+    "nova_group": 3
+  },
+  {
+    "product_name": "Alpro Plain",
+    "ingredients": "water, hulled soya beans (10,7%), sugar, calcium (tricalcium citrate), stabiliser (pectins), acidity regulators (sodium citrates, citric acid), sea salt, flavouring,  antioxidants (tocopherol-rich extract, fatty acid esters of ascorbic acid), vitamins (b12, d2), yogurt cultures (s, thermophilus, l, bulgaricus).",
+    "nova_group": 4
+  },
+  {
+    "product_name": "High Protein Drink Cacao",
+    "ingredients": "skimmed milk 81%, milk protein 17%, low-fat cocoa 1,2%, stabilizer (carrageenan), sweetener (sucralose), flavouring",
+    "nova_group": 4
+  },
+  {
+    "product_name": "Alpro® Mandeldrink Ungesüßt, 1 L, FRESH",
+    "ingredients": "water,  almond  (2,3%), calcium (tri-calcium phosphate), sea salt, stabilisers (guar gum, gellan gum), emulsifier (lecithins), potassium iodide, vitamins (b12, e, d2),",
+    "nova_group": 4
+  }
+]
